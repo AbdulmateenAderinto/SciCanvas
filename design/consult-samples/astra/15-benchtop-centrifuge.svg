@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Open benchtop microcentrifuge with a twelve-place rotor</title>
+  <g id="feet" fill="#475D70" stroke="#364D64" stroke-width="1">
+    <path d="M13 93L23 94V101L20 103L13 102ZM66 101L77 102V108L74 110L66 109ZM96 89L105 85V91L99 95L96 94Z"/>
+  </g>
+  <g id="lid" stroke="#718B9D" stroke-width="1.25">
+    <path fill="#BBCED9" d="M30 50L36 16Q37 9 45 7L51 6L107 14Q115 15 115 23L110 52Q109 59 101 61Z"/>
+    <path fill="#E5EEF3" d="M30 51L35 16Q36 8 44 9L101 17Q110 18 109 25L104 60Z"/>
+    <g id="lid-gasket" transform="matrix(1 .14 -.14 .94 70 34)">
+      <ellipse rx="31.5" ry="19.25" fill="#98B0C0"/>
+      <ellipse rx="28" ry="16.6" fill="#657F95" stroke="#4F697F"/>
+      <ellipse cy="1" rx="25.6" ry="14.65" fill="#C1D4DE" stroke="#557086"/>
+      <path fill="#D6E4EB" stroke="#97B1C1" stroke-width=".95" d="M-21 1C-21 -12 20 -14 21 1C19 13 -20 14 -21 1Z"/>
+      <path fill="#A5BECD" stroke="#839FAF" stroke-width=".95" d="M-5 -1Q0 -5 5 -1V2Q0 6 -5 2Z"/>
+    </g>
+    <path id="latch" fill="#607A90" stroke="#4B6274" stroke-width="1" d="M66 12L67 7L76 8L75 13Z"/>
+    <path id="hinges" fill="#69869B" stroke="#526A7F" d="M34 47L47 49V54L33 52ZM87 54L100 56V61L86 59Z"/>
+  </g>
+  <g id="housing" stroke="#718B9D" stroke-width="1.3">
+    <path fill="#C2D4DF" d="M7 72L111 62V85Q111 89 108 91L85 106Q82 108 75 107L13 99Q7 98 7 93Z"/>
+    <path fill="#E2EBF0" d="M7 71L79 80V107L13 99Q7 98 7 93Z"/>
+    <path fill="#AFC4D2" stroke="none" d="M81 84L110 65V86Q110 89 107 91L84 106L81 106Z"/>
+    <path fill="#EDF4F7" d="M10 66L31 51Q34 49 40 50L105 59Q115 61 109 66L86 82Q83 85 75 84L12 76Q3 74 10 66Z"/>
+    <path stroke-width="1" d="M8 77L75 86Q82 87 87 84L110 68"/>
+  </g>
+  <g id="rotor-chamber" transform="translate(59 66.75) rotate(7.5) scale(.98 .955)">
+    <ellipse rx="36" ry="14.15" fill="#BDD1DD" stroke="#819BAE" stroke-width="1.05"/>
+    <ellipse rx="33.8" ry="12.9" fill="#445D73" stroke="#374F65" stroke-width="1"/>
+    <g id="rotor">
+      <ellipse cy=".6" rx="29.6" ry="11.8" fill="#87A3B6" stroke="#354D62" stroke-width="1.1"/>
+      <ellipse rx="27.5" ry="11.3" fill="#68869F" stroke="#AAC2D0" stroke-width=".85"/>
+      <g id="tube-wells">
+        <g transform="translate(21.93 2.21)" id="well-01">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(16.05 6.05)" id="well-02">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(5.88 8.26)" id="well-03">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(-5.88 8.26)" id="well-04">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(-16.05 6.05)" id="well-05">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(-21.93 2.21)" id="well-06">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(-21.93 -2.21)" id="well-07">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(-16.05 -6.05)" id="well-08">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(-5.88 -8.26)" id="well-09">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(5.88 -8.26)" id="well-10">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(16.05 -6.05)" id="well-11">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+        <g transform="translate(21.93 -2.21)" id="well-12">
+          <ellipse rx="3.65" ry="1.85" fill="#C5D4DC"/>
+          <ellipse rx="2.95" ry="1.3" fill="#364D64"/>
+        </g>
+      </g>
+      <g id="hub" stroke="#465F77" stroke-width=".95">
+        <ellipse rx="12" ry="5.15" fill="#526F88"/>
+        <path fill="#A3B9C8" d="M-7 -3V.5C-7 5 7 5 7 .5V-3Z"/>
+        <ellipse cy="-3" rx="7" ry="3.3" fill="#DEEBF0"/>
+        <ellipse cy="-3" rx="2.2" ry="1" fill="#7B92A7" stroke-width=".8"/>
+      </g>
+    </g>
+  </g>
+  <g id="control-panel" transform="matrix(1 .13 0 1 15 80)">
+    <rect width="46" height="14" rx="3" fill="#4A647B" stroke="#365066" stroke-width="1.15"/>
+    <g id="display">
+      <rect x="3" y="2.5" width="23" height="9" rx="1.5" fill="#283D53"/>
+      <path stroke="#88D6CC" stroke-width="1.5" d="M6 7H9M12 7H15M20 7H23"/>
+    </g>
+    <circle cx="32" cy="7" r="3.25" fill="#63C4B8" stroke="#335163" stroke-width=".8"/>
+    <circle cx="41" cy="7" r="3.25" fill="#EF9176" stroke="#335163" stroke-width=".8"/>
+    <g id="dial" transform="translate(1.4 0)">
+      <ellipse cx="54" cy="7" rx="5.75" ry="6.15" fill="#7B96A9" stroke="#566E81" stroke-width="1"/>
+      <ellipse cx="52.6" cy="7.5" rx="5" ry="5.5" fill="#D5E3EA" stroke="#647E91" stroke-width=".95"/>
+      <path stroke="#4C687C" stroke-width="1.25" d="M52.6 3V6"/>
+    </g>
+  </g>
+  <g id="vents" stroke="#617C92" stroke-width="1.45">
+    <path d="M89 88V96M92.5 85.5V93.5M96 83V91M99.5 80.5V88.5M103 78V86M106.5 75.5V83.5"/>
+  </g>
+</svg>

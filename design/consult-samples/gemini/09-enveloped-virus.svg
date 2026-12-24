@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Trimeric club/crown glycoprotein spikes radiating around the envelope -->
+  <g id="spikes">
+    <!-- 12 spikes spaced every 30 degrees around (60,60) -->
+    <g transform="translate(60,60) rotate(0)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(30)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(60)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(90)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(120)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(150)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(180)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(210)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(240)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(270)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(300)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+    <g transform="translate(60,60) rotate(330)">
+      <path d="M-2.2,-33 L-2.2,-42.5 C-2.2,-44.5 -5.8,-45.2 -6.2,-48.2 C-6.6,-51.2 -3.6,-53.2 0,-53.2 C3.6,-53.2 6.6,-51.2 6.2,-48.2 C5.8,-45.2 2.2,-44.5 2.2,-42.5 L2.2,-33 Z"
+            fill="#C95973" stroke="#7A283D" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M0,-52.5 C3.1,-52.5 5.4,-50.8 5.1,-48.3 C4.8,-46.1 2.2,-45.4 1.6,-43.4 L1.6,-34 L0,-34 Z" fill="#B0435E"/>
+    </g>
+  </g>
+
+  <!-- Lipid bilayer envelope (cross-section ring) -->
+  <g id="envelope">
+    <circle cx="60" cy="60" r="35" fill="#DEAAB8" stroke="#854457" stroke-width="1.6"/>
+    <!-- Subtle inner bilayer leaflet ring -->
+    <circle cx="60" cy="60" r="31.5" fill="none" stroke="#C48597" stroke-width="1.15" stroke-dasharray="2.4 2.4"/>
+  </g>
+
+  <!-- Embedded membrane / envelope transmembrane proteins (M/E proteins) -->
+  <g id="membrane-proteins" fill="#E09B54" stroke="#8C5823" stroke-width="0.9">
+    <rect x="-1.6" y="-36.8" width="3.2" height="7.6" rx="1.4" transform="translate(60,60) rotate(15)"/>
+    <rect x="-1.6" y="-36.8" width="3.2" height="7.6" rx="1.4" transform="translate(60,60) rotate(75)"/>
+    <rect x="-1.6" y="-36.8" width="3.2" height="7.6" rx="1.4" transform="translate(60,60) rotate(135)"/>
+    <rect x="-1.6" y="-36.8" width="3.2" height="7.6" rx="1.4" transform="translate(60,60) rotate(195)"/>
+    <rect x="-1.6" y="-36.8" width="3.2" height="7.6" rx="1.4" transform="translate(60,60) rotate(255)"/>
+    <rect x="-1.6" y="-36.8" width="3.2" height="7.6" rx="1.4" transform="translate(60,60) rotate(315)"/>
+  </g>
+
+  <!-- Inner matrix & capsid core cavity -->
+  <g id="capsid-core">
+    <circle cx="60" cy="60" r="28" fill="#F7EAEF" stroke="#995C6E" stroke-width="1.35"/>
+    <!-- Subtle matte inner bowl shadow -->
+    <path d="M87,60 A27,27 0 0,1 37,74 A25,25 0 0,0 82,45 A27,27 0 0,1 87,60 Z" fill="#EDD8E0"/>
+    <!-- Dotted matrix protein ring -->
+    <circle cx="60" cy="60" r="24.2" fill="none" stroke="#C48D9E" stroke-width="1.6" stroke-dasharray="1.8 4.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Helical viral RNA genome with nucleocapsid protein beads -->
+  <g id="rna-genome">
+    <path d="M44,50
+             C47.5,44 55,44 58.5,49
+             C62,54 68.5,54.5 72.5,49.5
+             C77,44 80,52 76.5,58
+             C73,64 65,61 60.5,65.5
+             C56,70 50,74 44.5,69.5
+             C39.5,65.5 43.5,58.5 49.5,58.5
+             C55.5,58.5 62.5,70.5 70,71.5
+             C75,72.2 77.5,67 76.5,63.5"
+          fill="none" stroke="#5B4C96" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Nucleoprotein beads along RNA -->
+    <g fill="#8B7DC4" stroke="#473A7A" stroke-width="0.9">
+      <circle cx="46.5" cy="47.2" r="2.1"/>
+      <circle cx="56" cy="46.8" r="2.1"/>
+      <circle cx="65" cy="53" r="2.1"/>
+      <circle cx="75.5" cy="52" r="2.1"/>
+      <circle cx="73" cy="61.2" r="2.1"/>
+      <circle cx="61.5" cy="64.5" r="2.1"/>
+      <circle cx="49.5" cy="58.5" r="2.1"/>
+      <circle cx="43.8" cy="67.5" r="2.1"/>
+      <circle cx="53.5" cy="71" r="2.1"/>
+      <circle cx="67" cy="70.8" r="2.1"/>
+    </g>
+  </g>
+</svg>

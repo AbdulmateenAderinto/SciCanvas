@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Rubber anti-vibration feet -->
+  <g id="feet" fill="#465666" stroke="#2D3945" stroke-width="1.35" stroke-linejoin="round">
+    <rect x="21" y="88" width="13" height="6.5" rx="2.2"/>
+    <rect x="86" y="88" width="13" height="6.5" rx="2.2"/>
+  </g>
+
+  <!-- Main benchtop chassis housing -->
+  <g id="chassis">
+    <path d="M16,49
+             L104,49
+             L107,84
+             C107.4,87.5 104.8,90 101.2,90
+             L18.8,90
+             C15.2,90 12.6,87.5 13,84 Z"
+          fill="#E4EBF1" stroke="#54687B" stroke-width="1.65" stroke-linejoin="round"/>
+    <!-- Lower matte bevel & right flank depth shadow -->
+    <path d="M103,50 L105.6,83.5 C106,86.5 103.8,88.6 100.8,88.6 L19.2,88.6 C16.5,88.6 14.5,87 14.4,84.5 L94.5,84.5 C98,84.5 99.8,82.5 99.5,79 L97.5,50 Z"
+          fill="#CFD9E3"/>
+    <!-- Subtle ventilation louvers on right flank -->
+    <g stroke="#8B9EB0" stroke-width="1.15" stroke-linecap="round">
+      <line x1="99.5" y1="60" x2="102.8" y2="60"/>
+      <line x1="99.8" y1="64.5" x2="103.1" y2="64.5"/>
+      <line x1="100.1" y1="69" x2="103.4" y2="69"/>
+    </g>
+  </g>
+
+  <!-- Hinged low-profile curved lid -->
+  <g id="lid">
+    <path d="M16,49
+             C16.8,37.5 23.5,29 36,27.5
+             L84,27.5
+             C96.5,29 103.2,37.5 104,49 Z"
+          fill="#EFF4F8" stroke="#54687B" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Subtle lid front bevel band -->
+    <path d="M17.2,44.5 L102.8,44.5 L103.4,48.2 L16.6,48.2 Z" fill="#D8E2EC"/>
+    <!-- Recessed rotor viewing port / lid detail ellipse -->
+    <ellipse cx="60" cy="35.8" rx="19" ry="4.8" fill="#CFDBE6" stroke="#7A90A6" stroke-width="1.15"/>
+    <ellipse cx="60" cy="36.2" rx="11.5" ry="2.4" fill="#B9C9D8"/>
+    <!-- Centered metallic-slate lid release latch -->
+    <rect x="52.5" y="45.2" width="15" height="5.5" rx="2.2" fill="#8C9FB2" stroke="#4D6073" stroke-width="1.2"/>
+  </g>
+
+  <!-- Angled dark-slate front control panel -->
+  <g id="control-panel">
+    <rect x="21" y="56.5" width="74" height="25.5" rx="4.5" fill="#46586B" stroke="#2D3B4A" stroke-width="1.45"/>
+    <!-- Subtle panel lower recess edge -->
+    <path d="M22.5,78.5 L93.5,78.5 C93.5,80 92.2,81 90.8,81 L25.2,81 C23.8,81 22.5,80 22.5,78.5 Z" fill="#374757"/>
+  </g>
+
+  <!-- Digital RPM / Timer readout screen (clean geometric segments, no tiny text) -->
+  <g id="display">
+    <rect x="26.5" y="61" width="34" height="16.5" rx="2.6" fill="#22313F" stroke="#18232E" stroke-width="1.1"/>
+    <!-- Geometric numeric readout bars (RPM left, time right) -->
+    <g fill="#5EC9C2">
+      <!-- Simulated crisp LED bar-digits -->
+      <rect x="30.5" y="65.2" width="2.2" height="8" rx="0.8"/>
+      <rect x="34.8" y="65.2" width="5.2" height="2.1" rx="0.7"/>
+      <rect x="34.8" y="68.2" width="4.8" height="2.0" rx="0.7"/>
+      <rect x="34.8" y="71.1" width="5.2" height="2.1" rx="0.7"/>
+      <rect x="38.2" y="65.2" width="1.9" height="8" rx="0.7"/>
+      <!-- Divider dot -->
+      <circle cx="43.3" cy="69.2" r="1.15" fill="#8AE0DA"/>
+      <!-- Secondary timer bars -->
+      <rect x="46.5" y="66.2" width="5" height="2.1" rx="0.7"/>
+      <rect x="46.5" y="69.8" width="9.8" height="2.1" rx="0.7" fill="#3E9E98"/>
+    </g>
+  </g>
+
+  <!-- Tactile rotary dial and vivid start/open action buttons -->
+  <g id="buttons">
+    <!-- Rotary speed/time dial -->
+    <circle cx="71" cy="69.2" r="6.2" fill="#D9E4EE" stroke="#2D3B4A" stroke-width="1.25"/>
+    <circle cx="71" cy="69.2" r="3.6" fill="#BFCEDA"/>
+    <line x1="71" y1="64.5" x2="71" y2="67.2" stroke="#46586B" stroke-width="1.35" stroke-linecap="round"/>
+    <!-- Vivid blue Start / Short-spin button -->
+    <rect x="81.5" y="62.2" width="9.2" height="6.2" rx="2.0" fill="#3B8AD1" stroke="#225787" stroke-width="1.1"/>
+    <!-- Warm coral Stop / Lid-open button -->
+    <rect x="81.5" y="70.8" width="9.2" height="5.6" rx="2.0" fill="#D97455" stroke="#8C422B" stroke-width="1.1"/>
+  </g>
+</svg>

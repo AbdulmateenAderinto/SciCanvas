@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Laboratory mouse in lateral view</title>
+  <g id="tail">
+    <path fill="#E9AA9D" stroke="#BB8079" stroke-width=".95" d="M24 61C13 60 5 68 5 78C5 99 34 102 59 98C81 94 93 95 102 101C93 93 80 93 59 95C35 98 9 95 9 78C9 71 16 65 24 66Z"/>
+    <path stroke="#BB8079" stroke-width=".7" d="M15 62L17 67M10 66L13 69M7 71L10 73M5.5 77L9 78M6 83L10 83M8 88L12 87M12 92L15 90M17 95L19 92M22 97L23 94"/>
+  </g>
+  <g id="far-limbs">
+    <path fill="#D5DCE1" stroke="#939DA7" stroke-width="1.05" d="M52 64L59 72L64 76L56 79L48 72ZM79 58L89 72L92 75L87 78L78 71Z"/>
+    <path fill="#F2BAAE" stroke="#B98279" stroke-width=".9" d="M57 77L63 75L70 76Q74 76 74 79H60ZM89 73C93 75 98 72 101 76Q104 79 99 79H91L87 77Z"/>
+  </g>
+  <g id="far-ear">
+    <path fill="#E5E6E5" stroke="#939DA7" stroke-width="1.25" d="M80 40C77 27 87 19 93 23Q102 30 91 46Z"/>
+    <path fill="#ECB4AD" d="M85 38C83 28 91 23 93 29Q95 34 91 40Z"/>
+  </g>
+  <g id="coat">
+    <path fill="#F2F2EF" stroke="#8E99A4" stroke-width="1.4" d="M18 66C15 56 20 45 31 38C44 29 60 34 67 35C76 37 82 32 90 36C96 38 99 45 103 49L112 55C115 57 113 60 110 62C106 65 100 65 94 66C88 67 85 72 78 73C70 78 58 81 45 78C31 80 21 76 18 66Z"/>
+    <path fill="#DCE1E4" d="M19 67C19 71 33 77 42 74C61 76 64 71 76 69Q86 69 93 64C99 61 105 64 111 60C109 65 97 64 93 66C88 67 85 71 77 72C66 79 57 79 45 77C36 79 24 78 19 67Z"/>
+    <path fill="#DCE1E4" d="M68 38Q69 47 78 49L75 52Q64 48 68 38Z"/>
+    <path stroke="#C1C9CF" stroke-width="1" d="M59 40L62 42M57 43L59 45M67 57L70 58M65 60L68 61"/>
+  </g>
+  <g id="hind-leg">
+    <path fill="#F0F1EF" stroke="#99A4AD" stroke-width="1.15" d="M31 54C38 44 55 48 56 61Q57 69 49 76L51 80L42 82C31 82 23 74 22 65"/>
+    <path fill="#DCE1E4" d="M23 65C26 73 37 77 43 73Q53 70 55 61Q56 70 48 76L50 79L41 81Q25 81 23 65Z"/>
+    <path fill="#F4BEB0" stroke="#BB8079" stroke-width="1" d="M44 80C48 78 51 78 54 80L64 81Q68 81 68 83Q70 84 67 85L49 85Q45 85 44 80Z"/>
+    <path stroke="#BC837B" stroke-width=".85" d="M61 83L68 83M58 85L60 84"/>
+  </g>
+  <g id="foreleg">
+    <path fill="#F0F1EF" stroke="#99A4AD" stroke-width="1.1" d="M69 68C69 73 72 77 78 79L83 83L87 80L80 70Q79 66 76 65"/>
+    <path fill="#F4BEB0" stroke="#BB8079" stroke-width="1" d="M82 82L86 79L91 80C96 79 98 81 97 82Q101 85 96 85L87 85Q84 85 82 82Z"/>
+    <path stroke="#BC837B" stroke-width=".85" d="M91 82L97 82M92 83.5L97 84"/>
+  </g>
+  <g id="near-ear">
+    <path fill="#E9EAE8" stroke="#939DA7" stroke-width="1.25" d="M76 46C67 44 61 32 66 24C72 15 86 19 87 30C88 37 83 41 82 44"/>
+    <path fill="#EDB4AF" stroke="#CA8984" stroke-width=".9" d="M77 43C71 40 65 31 70 25C74 20 82 24 83 30Q84 35 80 40Z"/>
+    <path fill="#D99693" d="M77 42Q74 39 74 34Q80 31 81 36Q81 38 77 42Z"/>
+  </g>
+  <g id="face">
+    <path fill="#3E4352" stroke="#383B48" stroke-width=".95" d="M90 49Q92 44 96 47Q99 50 95 53Q90 54 90 49Z"/>
+    <path fill="#EA9B94" stroke="#BB7575" stroke-width=".9" d="M110 55Q115 54 115 57Q115 60 111 60Q109 58 110 55Z"/>
+    <path stroke="#8E7778" stroke-width=".95" d="M110 61Q108 63 105 62"/>
+    <g id="whiskers" stroke="#8D99A3" stroke-width=".75">
+      <path d="M103 56Q109 50 115 49M105 57L116 53M103 59Q109 60 116 65M101 60Q109 64 112 69"/>
+    </g>
+  </g>
+</svg>

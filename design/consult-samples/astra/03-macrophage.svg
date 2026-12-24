@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Macrophage with pseudopodia, phagosomes and lysosomes</title>
+  <g id="cell-body">
+    <path fill="#F5CEA5" stroke="#B7835D" stroke-width="1.45" d="M9 64C4 59 8 55 15 51C25 45 26 39 23 33C19 25 28 24 32 29C36 34 40 31 45 23C53 11 64 9 72 15C75 18 71 20 65 20C60 20 58 25 62 28C70 35 84 34 88 24C91 17 97 19 97 26C97 34 91 39 95 43C99 47 111 43 113 49C115 55 103 57 102 63C100 70 112 72 110 81C108 89 97 83 91 87C84 91 86 103 78 105C71 107 68 98 59 99C50 99 45 111 35 107C28 104 35 94 29 91C23 88 12 95 9 88C7 82 19 79 19 72C19 67 13 68 9 64Z"/>
+    <path fill="#E9B889" d="M10 87C18 88 23 82 30 85C39 88 33 98 40 99C47 100 50 91 61 92C72 93 75 100 78 94C83 79 91 78 99 79C108 81 103 74 103 70C116 86 106 83 96 85C82 86 87 104 77 104C70 104 68 97 59 98C48 98 45 109 36 106C29 104 37 95 30 90C24 86 13 94 10 87Z"/>
+    <path fill="#E9B889" d="M58 21C54 33 75 39 86 30C91 26 90 20 94 21C93 32 85 40 71 38C59 37 51 27 58 21Z"/>
+    <path stroke="#D49B6B" stroke-width="1.15" d="M13 60Q29 53 30 41M46 28Q50 19 57 18M106 50Q96 51 94 57M36 88Q38 90 39 95"/>
+  </g>
+  <g id="nucleus">
+    <path fill="#9387BE" stroke="#655B91" stroke-width="1.3" d="M33 64C32 49 45 37 59 41C68 43 70 51 64 56C59 60 61 65 67 66C76 67 79 77 71 82C58 91 35 83 33 64Z"/>
+    <path fill="#7F73AD" d="M35 68C44 82 70 84 73 71C80 82 47 96 35 68ZM62 57Q57 63 65 67C55 69 55 60 62 57Z"/>
+    <path fill="#7569A1" d="M38 57C39 50 48 44 52 45Q58 47 51 50Q45 52 44 57C42 60 38 61 38 57ZM45 73Q48 71 52 75Q56 79 51 79C47 78 43 76 45 73Z"/>
+  </g>
+  <g id="phagosomes" fill="#FFF0CF" stroke="#CA9766" stroke-width="1.05">
+    <path d="M71 54C70 46 75 40 82 40C90 40 94 46 93 53C92 60 87 64 80 63Q72 62 71 54Z"/>
+    <circle cx="29.5" cy="56" r="4.1"/>
+    <circle cx="84" cy="72.5" r="6.1"/>
+    <circle cx="47" cy="33" r="3.6"/>
+    <circle cx="39" cy="85" r="2.8"/>
+  </g>
+  <g id="phagosomal-contents" fill="#84B9AD" stroke="#568F86" stroke-width=".95">
+    <path d="M77 51L83 46C87 44 90 48 87 51L81 56C78 58 74 54 77 51Z"/>
+    <path d="M81 73Q82 69 86 71Q88 75 84 76Z"/>
+  </g>
+  <g id="lysosomes" fill="#E88356" stroke="#C66B42" stroke-width=".8">
+    <circle cx="72" cy="39.5" r="2.7"/>
+    <circle cx="91" cy="63" r="2.1"/>
+    <circle cx="29" cy="74" r="3.1"/>
+    <circle cx="25.5" cy="66.5" r="1.8"/>
+    <circle cx="55" cy="90.5" r="1.9"/>
+    <circle cx="72" cy="86.5" r="2.1"/>
+    <circle cx="37" cy="41" r="2.3"/>
+    <circle cx="54" cy="35.5" r="1.3"/>
+  </g>
+</svg>

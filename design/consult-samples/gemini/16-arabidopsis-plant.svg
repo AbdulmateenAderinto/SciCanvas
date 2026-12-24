@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Small nursery / lab terracotta pot -->
+  <g id="pot">
+    <!-- Tapered pot body -->
+    <path d="M40,89 L80,89 L75,108.5 C74.6,110 73.2,111 71.5,111 L48.5,111 C46.8,111 45.4,110 45,108.5 Z"
+          fill="#CC8260" stroke="#7A442B" stroke-width="1.55" stroke-linejoin="round"/>
+    <!-- Right-side matte cylindrical pot shadow -->
+    <path d="M72.5,90 L78.8,90 L74.2,108 C73.8,109.2 72.8,109.8 71.5,109.8 L67.8,109.8 Z" fill="#B56C4B"/>
+    <!-- Molded top pot rim collar -->
+    <rect x="37" y="83.5" width="46" height="6.2" rx="2.0" fill="#D9916F" stroke="#7A442B" stroke-width="1.5"/>
+    <path d="M75,84.6 L81.2,84.6 C81.6,84.6 82,85 82,85.5 L82,87.8 C82,88.3 81.6,88.7 81.2,88.7 L75,88.7 Z" fill="#C27958"/>
+  </g>
+
+  <!-- Potting soil mound -->
+  <g id="soil">
+    <ellipse cx="60" cy="83.2" rx="19" ry="3.2" fill="#6E5341" stroke="#4D3729" stroke-width="1.15"/>
+  </g>
+
+  <!-- Back layer of basal rosette leaves (spatulate Arabidopsis leaves) -->
+  <g id="rosette-leaves">
+    <!-- Back-left tall leaf -->
+    <path d="M58,82 C51,78 42,72 34,68.5 C29.5,66.5 29.5,71.5 33.5,75 C39,79.5 49,82 57,83 Z"
+          fill="#6BA36B" stroke="#39633B" stroke-width="1.35" stroke-linejoin="round"/>
+    <!-- Back-right tall leaf -->
+    <path d="M62,82 C69,78 78,72 86,68.5 C90.5,66.5 90.5,71.5 86.5,75 C81,79.5 71,82 63,83 Z"
+          fill="#6BA36B" stroke="#39633B" stroke-width="1.35" stroke-linejoin="round"/>
+    <!-- Upper-back rosette pair -->
+    <path d="M58,80.5 C53.5,74.5 49,68.5 45.5,66 C43,64.2 40.5,67.5 43,71.2 C46,75.5 52,79.5 57.5,81.5 Z"
+          fill="#5E9460" stroke="#39633B" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M62,80.5 C66.5,74.5 71,68.5 74.5,66 C77,64.2 79.5,67.5 77,71.2 C74,75.5 68,79.5 62.5,81.5 Z"
+          fill="#5E9460" stroke="#39633B" stroke-width="1.3" stroke-linejoin="round"/>
+    <!-- Front wide left spatulate leaf -->
+    <path d="M58.5,82.5 C49,81 36,77 27,76.5 C22.5,76.2 21.5,81.2 26.5,83.5 C34.5,87 48.5,85.5 58.5,83.8 Z"
+          fill="#85BC80" stroke="#39633B" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M55,83 C45,82.2 35,81.2 27.5,80" fill="none" stroke="#4F8050" stroke-width="0.95" stroke-linecap="round"/>
+    <!-- Front wide right spatulate leaf -->
+    <path d="M61.5,82.5 C71,81 84,77 93,76.5 C97.5,76.2 98.5,81.2 93.5,83.5 C85.5,87 71.5,85.5 61.5,83.8 Z"
+          fill="#85BC80" stroke="#39633B" stroke-width="1.4" stroke-linejoin="round"/>
+    <path d="M65,83 C75,82.2 85,81.2 92.5,80" fill="none" stroke="#4F8050" stroke-width="0.95" stroke-linecap="round"/>
+    <!-- Central-front overlapping spatulate leaves -->
+    <path d="M59,83 C53.5,85 45.5,87.5 41.5,86.5 C38.2,85.8 39,81.8 43.8,81 C49.5,80 55,81.2 59,82.5 Z"
+          fill="#94C98E" stroke="#39633B" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M61,83 C66.5,85 74.5,87.5 78.5,86.5 C81.8,85.8 81,81.8 76.2,81 C70.5,80 65,81.2 61,82.5 Z"
+          fill="#94C98E" stroke="#39633B" stroke-width="1.3" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Slender upright inflorescence stem (bolt), lateral branch, and sessile cauline leaves -->
+  <g id="stems-cauline-leaves">
+    <!-- Main inflorescence bolt -->
+    <path d="M60,81.5 C59.8,65 59.5,42 59.8,19.5"
+          fill="none" stroke="#487A46" stroke-width="2.1" stroke-linecap="round"/>
+    <!-- Secondary lateral flowering branch -->
+    <path d="M59.8,57.5 C67.5,52 75,44 81.5,33"
+          fill="none" stroke="#487A46" stroke-width="1.65" stroke-linecap="round"/>
+    <!-- Secondary left-side flowering branch -->
+    <path d="M59.7,62.5 C52.5,56.5 46,49 41.5,39"
+          fill="none" stroke="#487A46" stroke-width="1.55" stroke-linecap="round"/>
+    <!-- Sessile cauline leaves at stem nodes -->
+    <path d="M59.8,58 C64.5,57.5 68.5,59 71,61.5 C66.8,62.2 62.5,61 59.8,59.2 Z"
+          fill="#7AB376" stroke="#39633B" stroke-width="1.15" stroke-linejoin="round"/>
+    <path d="M59.7,63 C55,62.5 51,64 48.5,66.2 C52.8,67 57,65.8 59.7,64.2 Z"
+          fill="#7AB376" stroke="#39633B" stroke-width="1.15" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Signature elongated Brassicaceae siliques (seed pods) angling upward along stems -->
+  <g id="siliques">
+    <!-- Pedicels -->
+    <g fill="none" stroke="#487A46" stroke-width="1.0" stroke-linecap="round">
+      <line x1="59.7" y1="48" x2="53.5" y2="44"/>
+      <line x1="59.7" y1="41" x2="65.8" y2="37"/>
+      <line x1="59.7" y1="33.5" x2="54" y2="29.5"/>
+      <line x1="59.8" y1="27" x2="65.2" y2="23.5"/>
+      <line x1="72.5" y1="45.5" x2="77.5" y2="43"/>
+      <line x1="48" y1="50" x2="43" y2="48"/>
+    </g>
+    <!-- Slender linear silique pods -->
+    <g fill="#9BC97F" stroke="#42703A" stroke-width="1.05" stroke-linejoin="round">
+      <!-- Left-mid main stem silique -->
+      <path d="M53.5,44 L44.2,32.5 C43.6,31.8 44.5,30.8 45.4,31.4 L55,42.5 Z"/>
+      <!-- Right-mid main stem silique -->
+      <path d="M65.8,37 L74.2,24.8 C74.8,24 75.8,24.8 75.3,25.7 L67.4,38.2 Z"/>
+      <!-- Upper-left main stem silique -->
+      <path d="M54,29.5 L47.2,19.5 C46.7,18.8 47.6,18 48.4,18.6 L55.4,28.4 Z"/>
+      <!-- Upper-right main stem silique -->
+      <path d="M65.2,23.5 L71,14.8 C71.5,14.1 72.5,14.8 72,15.6 L66.6,24.5 Z"/>
+      <!-- Right lateral branch silique -->
+      <path d="M77.5,43 L87.8,35.8 C88.6,35.2 89.3,36.2 88.6,36.9 L78.6,44.5 Z"/>
+      <!-- Left lateral branch silique -->
+      <path d="M43,48 L32.5,41.2 C31.8,40.7 32.5,39.6 33.3,40.1 L44.1,46.6 Z"/>
+    </g>
+  </g>
+
+  <!-- Delicate 4-petaled white crucifer flowers & apical buds -->
+  <g id="flowers">
+    <!-- Main apex white 4-petaled flower -->
+    <g transform="translate(59.8, 16)">
+      <ellipse cx="0" cy="-3.3" rx="1.9" ry="2.8" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.9"/>
+      <ellipse cx="0" cy="3.3" rx="1.9" ry="2.8" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.9"/>
+      <ellipse cx="-3.3" cy="0" rx="2.8" ry="1.9" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.9"/>
+      <ellipse cx="3.3" cy="0" rx="2.8" ry="1.9" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.9"/>
+      <circle cx="0" cy="0" r="1.6" fill="#E6B23C" stroke="#9E7319" stroke-width="0.7"/>
+    </g>
+    <!-- Right branch apex 4-petaled flower -->
+    <g transform="translate(82.5, 30.5) scale(0.88)">
+      <ellipse cx="0" cy="-3.3" rx="1.9" ry="2.8" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.95"/>
+      <ellipse cx="0" cy="3.3" rx="1.9" ry="2.8" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.95"/>
+      <ellipse cx="-3.3" cy="0" rx="2.8" ry="1.9" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.95"/>
+      <ellipse cx="3.3" cy="0" rx="2.8" ry="1.9" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.95"/>
+      <circle cx="0" cy="0" r="1.6" fill="#E6B23C" stroke="#9E7319" stroke-width="0.75"/>
+    </g>
+    <!-- Left branch apex 4-petaled flower -->
+    <g transform="translate(40.5, 36.5) scale(0.84)">
+      <ellipse cx="0" cy="-3.3" rx="1.9" ry="2.8" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.95"/>
+      <ellipse cx="0" cy="3.3" rx="1.9" ry="2.8" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.95"/>
+      <ellipse cx="-3.3" cy="0" rx="2.8" ry="1.9" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.95"/>
+      <ellipse cx="3.3" cy="0" rx="2.8" ry="1.9" fill="#FFFFFF" stroke="#6E8C6F" stroke-width="0.95"/>
+      <circle cx="0" cy="0" r="1.6" fill="#E6B23C" stroke="#9E7319" stroke-width="0.75"/>
+    </g>
+    <!-- Unopened green apical buds flanking main apex -->
+    <ellipse cx="55.5" cy="19.8" rx="1.4" ry="2.1" transform="rotate(-25, 55.5, 19.8)" fill="#B5D99C" stroke="#487A46" stroke-width="0.85"/>
+    <ellipse cx="64.2" cy="19.5" rx="1.4" ry="2.1" transform="rotate(25, 64.2, 19.5)" fill="#B5D99C" stroke="#487A46" stroke-width="0.85"/>
+  </g>
+</svg>

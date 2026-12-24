@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Sweeping polar & lateral flagella -->
+  <g id="flagella" fill="none" stroke="#45754D" stroke-width="1.45" stroke-linecap="round">
+    <path d="M29,76 C21,82 17,76 11,83 C8.5,86 7.5,89 8.5,92"/>
+    <path d="M33,82 C27,91 20,89 15,98 C13,101.5 13,104.5 15,107"/>
+    <path d="M25,68 C17,67 16,59 9,60"/>
+    <path d="M40,84 C39,93 32,96 31,105"/>
+  </g>
+
+  <!-- Fine hair-like pili / fimbriae around cell surface -->
+  <g id="pili" transform="rotate(-22, 62, 57)" fill="none" stroke="#5B8C63" stroke-width="1.05" stroke-linecap="round">
+    <!-- Top edge -->
+    <line x1="39" y1="39" x2="38" y2="33.5"/>
+    <line x1="48" y1="38.5" x2="48.5" y2="33"/>
+    <line x1="57" y1="38.5" x2="56.5" y2="33"/>
+    <line x1="66" y1="38.5" x2="67" y2="33"/>
+    <line x1="75" y1="38.5" x2="75.5" y2="33"/>
+    <line x1="84" y1="39" x2="86" y2="33.8"/>
+    <!-- Right pole -->
+    <line x1="94.5" y1="45" x2="99.2" y2="41.8"/>
+    <line x1="98.5" y1="53" x2="104" y2="52"/>
+    <line x1="98.5" y1="61.5" x2="104" y2="62.5"/>
+    <line x1="94.5" y1="69" x2="99.2" y2="72.2"/>
+    <!-- Bottom edge -->
+    <line x1="84" y1="75" x2="85.5" y2="80.5"/>
+    <line x1="75" y1="75.5" x2="74.5" y2="81"/>
+    <line x1="66" y1="75.5" x2="66.5" y2="81"/>
+    <line x1="57" y1="75.5" x2="56" y2="81"/>
+    <line x1="48" y1="75.5" x2="48.5" y2="81"/>
+    <line x1="39" y1="75" x2="37.5" y2="80.2"/>
+    <!-- Left pole -->
+    <line x1="29.5" y1="45" x2="24.8" y2="41.8"/>
+    <line x1="25.5" y1="53" x2="20" y2="52"/>
+  </g>
+
+  <!-- Outer cell wall / capsule -->
+  <g id="cell-wall" transform="rotate(-22, 62, 57)">
+    <rect x="25.5" y="38.5" width="73" height="37" rx="18.5"
+          fill="#80B589" stroke="#3B6943" stroke-width="1.65"/>
+    <!-- Subtle matte lower shadow on outer wall -->
+    <path d="M97.2,57 C97.2,66.6 89.4,74.2 79.8,74.2 L44.2,74.2 C34.6,74.2 26.8,66.6 26.8,57 C26.8,56.2 26.9,55.5 27,54.8 C28.2,63 35.4,69.2 44.2,69.2 L79.8,69.2 C88.6,69.2 95.8,63 97,54.8 C97.1,55.5 97.2,56.2 97.2,57 Z"
+          fill="#6BA174"/>
+  </g>
+
+  <!-- Inner plasma membrane & cytoplasm -->
+  <g id="plasma-membrane" transform="rotate(-22, 62, 57)">
+    <rect x="30" y="42.8" width="64" height="28.4" rx="14.2"
+          fill="#C2E3C6" stroke="#4B7D54" stroke-width="1.2"/>
+  </g>
+
+  <!-- Condensed tangled nucleoid (chromosomal DNA) -->
+  <g id="nucleoid" transform="rotate(-22, 62, 57)" fill="none" stroke="#48669E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44,56.5
+             C44,50.5 50.5,48 53.5,52.5
+             C56,56.2 50,62.5 55,64.2
+             C60,65.8 61.5,57.5 64,52.5
+             C66.5,47.8 73.5,49.5 72.5,55.5
+             C71.5,61 65.5,61 68.5,64.2
+             C71.5,67.2 79.5,63.5 79,57
+             C78.5,51.5 72,50.5 67.5,55
+             C62.5,60 58,50.5 52,55.5
+             C47.5,59.2 44,61.5 44,56.5 Z"/>
+  </g>
+
+  <!-- Small circular plasmids -->
+  <g id="plasmids" transform="rotate(-22, 62, 57)" fill="none">
+    <circle cx="85" cy="54.5" r="3.4" stroke="#CC5E56" stroke-width="1.35"/>
+    <circle cx="38.2" cy="59.5" r="2.9" stroke="#D18E34" stroke-width="1.3"/>
+  </g>
+
+  <!-- Cytoplasmic ribosomes -->
+  <g id="ribosomes" transform="rotate(-22, 62, 57)" fill="#487550">
+    <circle cx="36.5" cy="51.5" r="1.1"/>
+    <circle cx="42" cy="48.5" r="1.1"/>
+    <circle cx="48.5" cy="65.2" r="1.1"/>
+    <circle cx="59.5" cy="47.5" r="1.05"/>
+    <circle cx="62" cy="66.2" r="1.1"/>
+    <circle cx="77.2" cy="48.5" r="1.1"/>
+    <circle cx="83.5" cy="63" r="1.1"/>
+    <circle cx="88.5" cy="59.5" r="1.05"/>
+    <circle cx="44.5" cy="64" r="1.0"/>
+    <circle cx="72" cy="66.5" r="1.0"/>
+  </g>
+</svg>

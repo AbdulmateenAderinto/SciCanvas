@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Long slender tapered laboratory mouse tail -->
+  <g id="tail">
+    <path d="M34,76.5
+             C25,79.5 19,86 12,83.5
+             C8.5,82.2 7.5,77.5 11,74.8
+             C13.5,73 16.5,73.5 17.5,74.5
+             C14.8,74.8 12.2,76.2 12.5,78.8
+             C12.8,81 17.5,81.5 24,76.5
+             C28,73.5 31.5,71.5 36,71 Z"
+          fill="#E5B2AE" stroke="#9C6662" stroke-width="1.25" stroke-linejoin="round"/>
+    <!-- Subtle transverse tail ring ticks -->
+    <g stroke="#B87E7A" stroke-width="0.8" stroke-linecap="round">
+      <line x1="28.5" y1="74.2" x2="29.5" y2="76.8"/>
+      <line x1="24" y1="77.2" x2="25" y2="79.5"/>
+      <line x1="19.5" y1="79.8" x2="20.2" y2="82.2"/>
+      <line x1="15" y1="81" x2="15" y2="83.4"/>
+    </g>
+  </g>
+
+  <!-- Limbs and dusty-rose paws resting cleanly on baseline y=86 -->
+  <g id="limbs-paws">
+    <!-- Far forepaw (slightly recessed) -->
+    <path d="M84,81 C86.5,83.5 89,84 91.5,84.5 C92.5,84.8 92.2,86.2 90.5,86.2 L82.5,86.2 Z"
+          fill="#D49E9A" stroke="#96615D" stroke-width="1.15" stroke-linejoin="round"/>
+    <!-- Near hindfoot (long rodent foot with delicate toes) -->
+    <path d="M42.5,79.5 C46,81.5 52,82.5 57.5,83.2 C59.8,83.5 60.5,85.8 58.2,86.2 L44.5,86.2 C41.5,86.2 39.5,84 40.5,81.5 Z"
+          fill="#E6B4B0" stroke="#96615D" stroke-width="1.25" stroke-linejoin="round"/>
+    <!-- Near forepaw -->
+    <path d="M77.5,79 C80.5,82 83.5,83.2 87,83.8 C88.8,84.1 89,86.2 87,86.2 L77.5,86.2 C75.5,86.2 75,84 76,82 Z"
+          fill="#E6B4B0" stroke="#96615D" stroke-width="1.25" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Main albino / warm-ivory laboratory mouse body (hunched side profile) -->
+  <g id="body">
+    <path d="M31.5,71
+             C30,57 38,44 53,42.5
+             C63.5,41.5 72.5,45.5 79.5,51.5
+             C86.5,56.5 96.5,61 106.5,67.5
+             C109,69.2 109.2,72 106.5,73.5
+             C100.5,76.8 92,78 84,79
+             C77,80 71,82.2 61,82.2
+             C53,82.2 46.5,81.2 40.5,79.5
+             C34.5,77.8 32,75 31.5,71 Z"
+          fill="#F0ECE6" stroke="#756C64" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Matte lower belly & haunch contour shading -->
+    <path d="M33.2,70.5 C34,74.8 36.8,77.2 42,78.6 C47.5,80.2 53.5,81 61,81 C70.5,81 76.5,78.8 83.5,77.8 C91,76.8 98.5,75.5 104.2,72.8 C98,74 90,74.5 82,74.8 C74,75 68,76.5 59.5,76.5 C50,76.5 41.5,74.5 36.5,69.5 C35,68 33.6,68.8 33.2,70.5 Z"
+          fill="#DED7CD"/>
+    <!-- Subtle crouched hind-haunch crease line -->
+    <path d="M44.5,62.5 C52.5,61.5 58.5,67 57.5,74.5 C56.8,78.5 53.5,80.5 48.5,80.5"
+          fill="none" stroke="#B5ACA2" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Large rounded translucent mouse ear (pinna) -->
+  <g id="ear">
+    <path d="M74.5,53.5
+             C71,49.5 68.8,43.5 72,38.8
+             C75.2,34.2 82.5,35.2 85.8,40.2
+             C88.8,44.8 87,51.5 82.5,54.8"
+          fill="#EAE4DC" stroke="#756C64" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Inner dusty-rose ear concha -->
+    <path d="M75.5,51.5
+             C73.2,48.5 72.2,44.2 74.4,41.2
+             C76.5,38.2 81.2,39 83.2,42.4
+             C85.2,45.8 83.8,50.2 80.5,52.5 Z"
+          fill="#E6B2AE" stroke="#A8706C" stroke-width="1.05" stroke-linejoin="round"/>
+    <!-- Delicate inner ear ridge -->
+    <path d="M77,49 C76.2,46.2 77.2,43.5 79.8,43"
+          fill="none" stroke="#BA827E" stroke-width="1.0" stroke-linecap="round"/>
+  </g>
+
+  <!-- Eye and nose tip -->
+  <g id="face-details">
+    <!-- Classic ruby-dark lab mouse eye -->
+    <circle cx="94.8" cy="65.8" r="2.35" fill="#8C333F" stroke="#521D24" stroke-width="0.9"/>
+    <!-- Dusty-rose nose tip -->
+    <ellipse cx="107.6" cy="70.2" rx="2.0" ry="1.8" fill="#DE9593" stroke="#965654" stroke-width="0.9"/>
+  </g>
+
+  <!-- Fine whiskers -->
+  <g id="whiskers" fill="none" stroke="#8F857C" stroke-width="0.9" stroke-linecap="round">
+    <path d="M104.5,72 C108.5,73.5 111.5,75.5 113.5,78"/>
+    <path d="M103.5,73.2 C107,76 109.5,78.8 111,81.8"/>
+    <path d="M105,70.5 C109,70.8 112.5,71.8 115,73.2"/>
+  </g>
+</svg>

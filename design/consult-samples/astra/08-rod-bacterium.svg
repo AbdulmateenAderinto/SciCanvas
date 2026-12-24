@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Flagellated rod-shaped bacterium in section</title>
+  <g id="bacterium" transform="translate(1.8 0) scale(.97)">
+    <g id="flagella" stroke="#4D9B8E">
+      <path stroke-width="2.25" d="M77 82C92 93 99 81 108 87C116 93 108 103 114 108"/>
+      <path stroke-width="1.9" d="M83 76C101 81 93 62 103 60C110 59 111 67 115 65"/>
+      <path stroke-width="1.9" d="M69 88C73 100 91 93 93 104C94 110 88 111 83 111"/>
+    </g>
+    <g id="cell" transform="rotate(32 50 53)">
+      <g id="fimbriae" stroke="#519F8E" stroke-width="1.45">
+        <path d="M12 47Q5 46 4 41M18 39Q11 35 11 30M26 34Q22 30 24 24M35 33Q36 28 33 24M44 33Q48 28 46 22M54 33Q56 30 54 25M63 34Q67 30 66 24M74 35Q80 31 79 27M83 39Q90 38 93 32M89 45Q93 44 94 41"/>
+        <path d="M10 56Q6 56 2 61M15 64Q9 65 8 71M22 70Q15 75 17 80M31 73Q26 78 27 83M40 73Q41 78 37 82M50 73Q47 78 51 83M60 73Q58 78 60 82M69 72Q67 78 73 83M78 71Q77 75 80 78"/>
+      </g>
+      <g id="envelope">
+        <rect x="8" y="31" width="84" height="44" rx="22" fill="#84C3A5" stroke="#438775" stroke-width="1.45"/>
+        <path fill="#65AC92" d="M9 53Q14 70 33 70H70Q86 70 91 53Q89 74 70 74H30Q11 73 9 53Z"/>
+        <rect x="12" y="35" width="76" height="35" rx="17.5" fill="#B2E1BA" stroke="#509880" stroke-width="1"/>
+        <rect x="15" y="38" width="70" height="29" rx="14.5" fill="#D6EDD0" stroke="#72B18E" stroke-width="1"/>
+      </g>
+      <g id="nucleoid" stroke="#378C84" stroke-width="1.7">
+        <path d="M29 51C28 45 36 44 37 50C38 55 39 58 43 58C49 58 43 44 49 44C55 44 52 56 57 56C63 56 59 45 65 46C70 47 65 58 71 56C77 55 71 48 65 51C60 54 66 61 60 61C54 61 59 48 54 48C48 48 55 61 49 61C43 61 47 46 41 46C36 46 39 57 33 57Q29 57 29 51Z"/>
+      </g>
+      <g id="ribosomes" fill="#619F83">
+        <circle cx="22" cy="48" r="1.5"/>
+        <circle cx="25" cy="53" r="1.05"/>
+        <circle cx="35" cy="42" r="1.15"/>
+        <circle cx="30" cy="61" r="1.4"/>
+        <circle cx="38" cy="59" r="1"/>
+        <circle cx="41" cy="63" r="1.35"/>
+        <circle cx="56" cy="43" r="1.25"/>
+        <circle cx="54" cy="62" r=".95"/>
+        <circle cx="63" cy="42" r="1"/>
+        <circle cx="68" cy="61" r="1.6"/>
+        <circle cx="73" cy="45" r="1.25"/>
+        <circle cx="78" cy="57" r="1"/>
+      </g>
+      <g id="plasmids" stroke="#BB8841" stroke-width="1.5">
+        <ellipse cx="24" cy="58.5" rx="2.9" ry="2.2"/>
+        <ellipse cx="78" cy="50" rx="3" ry="2.5"/>
+      </g>
+    </g>
+  </g>
+</svg>

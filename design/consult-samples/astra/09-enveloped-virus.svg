@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Enveloped virion in section with surface spikes and a faceted core</title>
+  <g id="lipid-envelope">
+    <circle cx="60" cy="60" r="39.5" fill="#B5ABD8" stroke="#7062A0" stroke-width="1.4"/>
+    <circle cx="60" cy="60" r="35.6" stroke="#8978B6" stroke-width="3.5" stroke-dasharray=".85 3.14"/>
+    <circle cx="60" cy="60" r="32.5" fill="#E9E4F4" stroke="#8575AE" stroke-width="1.2"/>
+  </g>
+  <g id="spike-glycoproteins">
+    <g transform="rotate(0 60 60)" id="spike-01">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(25.714 60 60)" id="spike-02">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(51.429 60 60)" id="spike-03">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(77.143 60 60)" id="spike-04">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(102.857 60 60)" id="spike-05">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(128.571 60 60)" id="spike-06">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(154.286 60 60)" id="spike-07">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(180 60 60)" id="spike-08">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(205.714 60 60)" id="spike-09">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(231.429 60 60)" id="spike-10">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(257.143 60 60)" id="spike-11">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(282.857 60 60)" id="spike-12">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(308.571 60 60)" id="spike-13">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+    <g transform="rotate(334.286 60 60)" id="spike-14">
+      <path fill="#D97E68" stroke="#AE554D" stroke-width="1" d="M58.4 23L58 12H62L61.6 23Z"/>
+      <path fill="#F09374" stroke="#B55249" stroke-width="1.05" d="M56.5 14C55 13 53.5 10 54.5 8.7Q55 7.5 57 8Q58 5.5 60 5.5Q62 5.5 63 8Q66 7.4 66 10Q65.5 13 63.5 14Q60 16.5 56.5 14Z"/>
+      <path fill="#D96E5D" d="M55.6 11.6Q61 14 65.3 9.7Q64 14.7 60 14.7Q57 14.7 55.6 11.6Z"/>
+    </g>
+  </g>
+  <g id="capsid" stroke="#615B9A" stroke-width="1.15">
+    <path fill="#A49ACF" d="M60 33L83.4 46.5V73.5L60 87L36.6 73.5V46.5Z"/>
+    <path fill="#857DB9" d="M36.6 73.5L60 69L83.4 73.5L60 87Z"/>
+    <path fill="#C8BFE3" d="M36.6 46.5L60 33L83.4 46.5L60 51Z"/>
+    <path stroke-width=".95" d="M36.6 46.5L47 60L36.6 73.5M83.4 46.5L73 60L83.4 73.5M60 33V87"/>
+    <path fill="#F7F3FB" d="M60 40.5L77 50.2V69.8L60 79.5L43 69.8V50.2Z"/>
+  </g>
+  <g id="genome" stroke="#8261A3" stroke-width="2.2">
+    <path d="M49 57C49 51 55 51 55 57S53 70 58 70C65 70 55 49 62 49C69 49 60 66 67 66C73 66 67 56 71 55"/>
+  </g>
+</svg>

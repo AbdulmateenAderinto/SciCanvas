@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Outer mitochondrial membrane (3/4 cutaway bean shell) -->
+  <g id="outer-membrane" transform="rotate(-14, 60, 60)">
+    <!-- Whole outer shell -->
+    <path d="M32,33
+             C50,29 72,29 89,33
+             C102,36 109,46 109,59
+             C109,73 101,84 87,87
+             C70,90 48,90 31,87
+             C18,84 11,73 11,59
+             C11,45 18,36 32,33 Z"
+          fill="#D97866" stroke="#823428" stroke-width="1.7" stroke-linejoin="round"/>
+    <!-- Lower underside matte shadow -->
+    <path d="M107.2,61 C106.5,73.5 98.5,83 86,85.5 C69.5,88.5 48.5,88.5 32,85.5 C20.5,83.2 13.5,74.8 12.6,63.5 C19,74 30,79.5 48,80.5 C68,81.5 88,79.5 99.5,71.5 C103.5,68.8 106,65.2 107.2,61 Z"
+          fill="#BF5F4E"/>
+    <!-- Cutaway rim lip -->
+    <path d="M33,36.8
+             C50,33.5 71,33.5 87.5,36.8
+             C98.5,39 104.5,47.2 104.5,57
+             C104.5,67 98,74.5 86.5,76.8
+             C70.5,79.8 49.5,79.8 33.5,76.8
+             C21.8,74.5 15.5,67 15.5,57
+             C15.5,47 21.5,39 33,36.8 Z"
+          fill="#F0B7A5" stroke="#8C3D30" stroke-width="1.25"/>
+  </g>
+
+  <!-- Intermembrane space recess -->
+  <g id="intermembrane-space" transform="rotate(-14, 60, 60)">
+    <path d="M34.5,39.5
+             C50.5,36.5 70.5,36.5 86,39.5
+             C95.5,41.4 100.8,48.2 100.8,56.8
+             C100.8,65.5 95,72 85.2,74
+             C70,76.8 50,76.8 34.8,74
+             C24.8,72 19.2,65.5 19.2,56.8
+             C19.2,48.2 24.5,41.4 34.5,39.5 Z"
+          fill="#F5D3C4"/>
+  </g>
+
+  <!-- Inner mitochondrial membrane folded into organic cristae enclosing the matrix -->
+  <g id="inner-membrane-cristae" transform="rotate(-14, 60, 60)">
+    <path id="matrix" d="M34,42.2
+             C40,41 44,41.2 44.5,44.2
+             L44.5,55.5 C44.5,58.5 49,58.5 49,55.5
+             L49,43.2 C49.5,40.4 55.5,40.2 59.5,40.4
+             C62.5,40.6 63.5,42.5 63.5,45.2
+             L63.5,57.2 C63.5,60.2 68.2,60.2 68.2,57.2
+             L68.2,43.5 C68.5,41 74,41 78.5,41.5
+             C81.2,41.8 82,43.6 82,46.2
+             L82,55.2 C82,58.2 86.4,58.2 86.4,55.2
+             L86.4,44.8 C86.8,42.8 90.5,43.8 93.2,46.2
+             C96.2,49 97.6,53 97.6,56.8
+             C97.6,62.5 94,68.2 86.5,70.5
+             C82.5,71.8 79,71.2 78.5,68.5
+             L78.5,58.8 C78.5,55.8 74,55.8 74,58.8
+             L74,69.8 C73.5,72.4 67.5,73 63,73.2
+             C59.8,73.3 58.6,71.2 58.6,68.5
+             L58.6,57.5 C58.6,54.5 54,54.5 54,57.5
+             L54,70 C53.5,72.5 47,72.6 42.5,72.2
+             C39.8,72 38.8,70 38.8,67.5
+             L38.8,59 C38.8,56 34.4,56 34.4,59
+             L34.4,68.6 C34,70.8 29.8,70.2 26.8,67.5
+             C23.5,64.5 22.4,60.8 22.4,56.8
+             C22.4,50 26.5,43.8 34,42.2 Z"
+          fill="#F5CE8D" stroke="#A64E2E" stroke-width="1.45" stroke-linejoin="round"/>
+    <!-- Subtle inner matrix shading along lower folds -->
+    <path d="M27,63.5 C29.5,66.5 32.5,67.5 33,66 L33,61.5 L27,63.5 Z" fill="#E6B873"/>
+    <path d="M40.5,68.5 C43.5,70.5 49.5,70.6 52.5,69.2 L52.5,64.5 L40.5,68.5 Z" fill="#E6B873"/>
+    <path d="M60.2,69.5 C63.5,71.2 69.5,71 72.5,69.2 L72.5,64.5 L60.2,69.5 Z" fill="#E6B873"/>
+  </g>
+
+  <!-- Mitochondrial DNA circular rings -->
+  <g id="mtdna" transform="rotate(-14, 60, 60)" fill="none" stroke="#456AA6" stroke-width="1.25">
+    <ellipse cx="30" cy="51.5" rx="3.4" ry="2.7" transform="rotate(-20, 30, 51.5)"/>
+    <ellipse cx="90.8" cy="60.5" rx="3.2" ry="2.5" transform="rotate(25, 90.8, 60.5)"/>
+  </g>
+
+  <!-- Mitoribosome granules in matrix -->
+  <g id="ribosomes" transform="rotate(-14, 60, 60)" fill="#8F492B">
+    <circle cx="38.5" cy="48.5" r="1.2"/>
+    <circle cx="52.2" cy="48" r="1.2"/>
+    <circle cx="56.5" cy="50.5" r="1.15"/>
+    <circle cx="71.8" cy="49.5" r="1.2"/>
+    <circle cx="75.8" cy="52" r="1.15"/>
+    <circle cx="45.5" cy="64.5" r="1.15"/>
+    <circle cx="65.8" cy="66" r="1.2"/>
+    <circle cx="85" cy="64.5" r="1.15"/>
+  </g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Open 1.5 mL microcentrifuge tube</title>
+  <g id="hinge" fill="#C4D9E3" stroke="#7594A7" stroke-width="1.15">
+    <path d="M60 29L68 28Q71 28 72 24L76 28Q74 33 70 33H60Z"/>
+  </g>
+  <g id="polypropylene-body">
+    <path fill="#E6F1F5" stroke="#7193A9" stroke-width="1.35" d="M30 30H63V72Q63 75 62 78L52 106C50 112 43 112 41 106L31 78Q30 75 30 72Z"/>
+    <path fill="#C7DCE6" d="M55 33H62.2V73L51 106Q49 111 44 109L48 105L56 74Z"/>
+    <path stroke="#AEC9D7" stroke-width=".85" d="M32.5 35V73L43 105Q46.5 111 50 105L60.5 73V35"/>
+    <path fill="#BACFDC" d="M31 32H62V38Q46 42 31 38Z"/>
+  </g>
+  <g id="sample">
+    <path fill="#62BEBB" stroke="#338E94" stroke-width="1" d="M32.6 67H60.4V73Q60.4 75 59 78L49.5 105Q46.5 110 43.5 105L34 78Q32.6 75 32.6 73Z"/>
+    <path fill="#49A5A6" d="M55 68H60L59.7 74L49.2 104.5Q48 107 46 106.8L53.5 79Q55 75 55 68Z"/>
+    <ellipse cx="46.5" cy="67" rx="13.9" ry="2.65" fill="#A2DEDA" stroke="#338E94" stroke-width="1"/>
+  </g>
+  <g id="graduations" stroke="#6D92A7" stroke-width="1.2">
+    <path d="M31 43L39 44M31 50L35.5 50.6M31 57L39 58M31 64L35.5 64.6M31 71L39 72M32.5 78L37 78.6M35 85L42 86"/>
+  </g>
+  <g id="writing-panel">
+    <path fill="#F7FAFB" stroke="#B6CEDB" stroke-width=".8" d="M43 44Q50 44.4 57 43V60Q50 61.2 43 61Z"/>
+  </g>
+  <g id="mouth" stroke="#7193A9" stroke-width="1.1">
+    <path fill="#BCD4E1" d="M27 29V33C27 38.5 66 38.5 66 33V29Z"/>
+    <ellipse cx="46.5" cy="29" rx="19.5" ry="4.4" fill="#ECF6F8" stroke-width="1.3"/>
+    <ellipse cx="46.5" cy="29" rx="15" ry="2.6" fill="#92B4C8" stroke-width=".85"/>
+  </g>
+  <g id="flip-cap" transform="translate(87 19) rotate(-25)" stroke="#7193A9" stroke-width="1.15">
+    <path id="opening-tab" fill="#C4D9E3" d="M14 -1H22Q24 -1 24 1V4Q24 6 21 6L13 5Z"/>
+    <path fill="#B2CDDC" d="M-19 0V4C-19 11 19 11 19 4V0Z"/>
+    <ellipse cx="0" cy="0" rx="19" ry="5.3" fill="#E2EFF5"/>
+    <path id="seal" fill="#C2DAE5" d="M-14 -4V0C-14 5 14 5 14 0V-4Z"/>
+    <ellipse cx="0" cy="-4" rx="14" ry="3.65" fill="#F0F8FA"/>
+    <ellipse cx="0" cy="-4" rx="11" ry="2" stroke-width=".9" fill="#A8C6D5"/>
+  </g>
+</svg>

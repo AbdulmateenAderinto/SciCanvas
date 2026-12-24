@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Surface B-cell receptors (membrane IgM/IgD) radiating evenly around perimeter -->
+  <g id="surface-bcr" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 12 receptors at 30-degree intervals around (60,60), anchored at r=33.5 -->
+    <g transform="translate(60,60) rotate(0)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(30)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(60)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(90)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(120)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(150)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(180)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(210)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(240)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(270)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(300)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+    <g transform="translate(60,60) rotate(330)">
+      <path d="M0,-33.5 L0,-43 M0,-43 L-5.2,-49.5 M0,-43 L5.2,-49.5" stroke="#2D62A6" stroke-width="1.8"/>
+      <path d="M-7,-45.2 L-3.6,-49.6 M7,-45.2 L3.6,-49.6" stroke="#5A9AD6" stroke-width="1.4"/>
+    </g>
+  </g>
+
+  <!-- Subtle organic lymphocyte cell body & narrow cytoplasm -->
+  <g id="cytoplasm">
+    <path d="M60,25.5 C79.5,25.5 94.5,40.5 94.5,60 C94.5,79.2 79.2,94.5 60,94.5 C40.5,94.5 25.5,79.5 25.5,60 C25.5,40.8 40.8,25.5 60,25.5 Z"
+          fill="#C5DBF0" stroke="#4D7199" stroke-width="1.65"/>
+    <!-- Matte lower-right inner crescent depth -->
+    <path d="M93.2,59 C93.2,78 78.5,93.2 59.5,93.2 C47,93.2 36,87 30.5,77.5 C37.5,84.5 47.5,88.5 58.5,88.5 C76.5,88.5 89.5,75.5 91.2,57.5 C92.2,57.8 93.2,58.3 93.2,59 Z"
+          fill="#ACC9E6"/>
+    <!-- Small cytoplasmic organelles in slightly wider upper-right rim -->
+    <ellipse cx="83.5" cy="43.5" rx="3.2" ry="1.8" transform="rotate(38, 83.5, 43.5)" fill="#D98B7A" stroke="#8C483B" stroke-width="0.8"/>
+    <circle cx="87.2" cy="51.2" r="1.5" fill="#89A9CC"/>
+    <circle cx="77.2" cy="36.2" r="1.4" fill="#89A9CC"/>
+  </g>
+
+  <!-- Large high-N:C-ratio resting lymphocyte nucleus -->
+  <g id="nucleus">
+    <circle cx="57.5" cy="61.5" r="24" fill="#7C8DC2" stroke="#435385" stroke-width="1.4"/>
+    <!-- Condensed peripheral chromatin texture -->
+    <path d="M57.5,39 C68.5,39 77.8,46.8 79.7,57.2 C76.8,51.5 70.5,46.5 62.5,45.2 C55,44 48,46.5 43.5,51.5 C45.8,44.2 51.2,39 57.5,39 Z"
+          fill="#6778AD"/>
+    <path d="M77.5,72.5 C73.2,80 65.5,84.2 56.8,84.2 C45.5,84.2 36.2,75.8 34.9,64.8 C38.8,73.2 47.2,78.6 57.2,78.6 C66,78.6 73,76 77.5,72.5 Z"
+          fill="#6778AD"/>
+    <!-- Soft euchromatin pockets -->
+    <ellipse cx="52.5" cy="55.5" rx="7.2" ry="5.5" transform="rotate(-18, 52.5, 55.5)" fill="#93A3D4"/>
+    <ellipse cx="64.5" cy="67" rx="5.2" ry="4" transform="rotate(20, 64.5, 67)" fill="#93A3D4"/>
+    <!-- Small inconspicuous resting nucleolus -->
+    <circle cx="62" cy="57.5" r="4.2" fill="#4F5E91"/>
+  </g>
+</svg>
