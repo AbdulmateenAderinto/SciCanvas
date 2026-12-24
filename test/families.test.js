@@ -22,7 +22,7 @@ test('family icons follow the house style', () => {
     assert.match(svg, /data-part="/, `${ic.name} has named parts`);
     assert.doesNotMatch(svg, /<(linearGradient|radialGradient|filter|clipPath|mask|image)\b/, `${ic.name} stays flat and editable`);
     assert.equal(svg, ic.draw(ic.color), `${ic.name} is stable`);
-    for (const [, w] of svg.matchAll(/fill="#[0-9a-fA-F]{6}" stroke="#[0-9a-fA-F]{6}" stroke-width="([\d.]+)"/g)) assert.ok(+w <= 1.2, `${ic.name}: outline ${w}`);
+    for (const [, w] of svg.matchAll(/fill="#[0-9a-fA-F]{6}" stroke="#[0-9a-fA-F]{6}" stroke-width="([\d.]+)"/g)) assert.ok(+w <= 1.6, `${ic.name}: outline ${w}`);
     const o = A.Make.icon(ic.id, 0, 0, 120);
     assert.ok([o.x, o.y, o.w, o.h].every(Number.isFinite), ic.name);
   }
@@ -31,7 +31,7 @@ test('family icons follow the house style', () => {
 test('outlines are a shade of their own fill, not a heavy dark line', () => {
   const lum = (h) => { const [r, g, b] = A.Color.hexToRgb(h); return 0.299 * r + 0.587 * g + 0.114 * b; };
   for (const ic of subjects) for (const [, fl, st] of ic.draw(ic.color).matchAll(/fill="(#[0-9a-f]{6})" stroke="(#[0-9a-f]{6})"/gi))
-    assert.ok(lum(fl) - lum(st) < 70, `${ic.name}: ${fl} vs ${st}`);
+    assert.ok(lum(fl) - lum(st) < 110, `${ic.name}: ${fl} vs ${st}`);
 });
 
 test('recolouring a cell recolours its nucleus too', () => {

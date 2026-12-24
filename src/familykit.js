@@ -15,10 +15,10 @@
   const L = (c, k) => Color.mix(c, '#ffffff', k), D = (c, k) => Color.mix(c, '#000000', k);
 
   const STYLE = {
-    outline: 0.2,      // outline = fill mixed this far towards black (pale fills: towards slate)
-    strokeScale: 0.72, // all drawn stroke widths are scaled by this (RefinedKit's 1.2 → ~0.86)
-    shade: 0.06,       // the faint lower-right shade band inside bodies
-    shadeOff: 1.6,
+    outline: 0.4,      // outline = a darker, slightly more saturated relative of the fill (Astra 6.3 sample rules)
+    strokeScale: 1,    // contour ~1.2 on a ~100 box (≈1.45 on 120); interior marks stay finer
+    shade: 0.13,       // one darker plane along the lower-right rim inside bodies (matte, no highlight)
+    shadeOff: 2.6,
     nucleus: '#6f7fd6', // nucleus hue the cell colour is blended with (soft blue-violet)
     nucMix: 0.68,
     granule: 0.3,      // granule darkness against the cytoplasm
@@ -64,7 +64,9 @@
   // Final pass over a family icon: thinner strokes, and outlines recomputed from their own fill (about 20% darker).
   const outlineOf = (fill) => {
     const [r, g, b] = Color.hexToRgb(fill), lum = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
-    return lum > 0.86 ? Color.mix(fill, '#6f8698', 0.38) : D(fill, STYLE.outline);
+    const k = lum > 0.86 ? STYLE.outline * 0.9 : STYLE.outline, d = Color.hexToRgb(D(fill, k)), m = (d[0] + d[1] + d[2]) / 3;
+    const sat = d.map((v) => Math.max(0, Math.min(255, Math.round(m + (v - m) * 1.25))));
+    return lum > 0.93 ? Color.mix(fill, '#5f7487', 0.5) : '#' + sat.map((v) => v.toString(16).padStart(2, '0')).join('');
   };
   function finish(svg) {
     return svg
@@ -104,7 +106,11 @@
         return s1;
       }
       case 'none': return '';
-      default: return hiBody(wob(cx, cy, s, s * 0.94, r, { amp: 0.015 }), c, o);
+      default: { // euchromatic nucleus: a few soft heterochromatin patches and one nucleolus
+        let s1 = hiBody(wob(cx, cy, s, s * 0.94, r, { amp: 0.015 }), c, o);
+        for (let k = 0; k < 5; k++) { const a = r() * 6.3, d = 0.35 + r() * 0.4; s1 += ell(cx + Math.cos(a) * s * d, cy + Math.sin(a) * s * d, s * (0.1 + r() * 0.07), s * (0.07 + r() * 0.05), D(c, 0.12), { stroke: 'none', w: 0, rot: r() * 180 }); }
+        return s1 + circ(cx + s * 0.2, cy - s * 0.15, s * 0.16, D(c, 0.22), { stroke: 'none', w: 0 });
+      }
     }
   }
 
@@ -210,6 +216,10 @@
     }
     if (o.granules) inner += speckle(cx, cy, rx * 0.85, ry * 0.85, o.granules, o.granC || D(c, STYLE.granule), r, { min: o.granR ?? 1, max: (o.granR ?? 1) * 1.8, op: 0.9 });
     if (o.vesicles) for (let k = 0; k < o.vesicles; k++) { const a = r() * 6.3, d = 0.4 + r() * 0.42; inner += circ(cx + Math.cos(a) * rx * d, cy + Math.sin(a) * ry * d, 1.8 + r() * 1.2, o.vesC || L(c, 0.55), { w: 0.6 }); }
+    if (!o.er && !o.mito && !o.granules && !o.vesicles && o.plain !== true && (o.nuc || 'round') !== 'none') { // quiet default cytoplasm: two mitochondria and a few vesicles
+      for (let k = 0; k < 2; k++) { const a = r() * 6.3, mx = cx + Math.cos(a) * rx * 0.78, my = cy + Math.sin(a) * ry * 0.78; inner += ell(mx, my, rx * 0.11, rx * 0.06, L('#e9a07a', 0.15), { rot: (a * 180) / Math.PI + 90, w: 0.6 }); }
+      for (let k = 0; k < 3; k++) { const a = r() * 6.3; inner += circ(cx + Math.cos(a) * rx * 0.8, cy + Math.sin(a) * ry * 0.8, rx * 0.04, L(c, 0.5), { w: 0.5 }); }
+    }
     const nuc = nucleus(o.nuc || 'round', nx, ny, ns, r, o.nucC || nucColour(c));
     if (o.surf) surf = surface(o.surf, cx, cy, Math.min(rx, ry) * (o.surfR ?? 0.98), o.surfN ?? 8, r, { color: o.surfC, light: o.surfLight, body: c, sc: o.surfSc });
     return part('processes', back || '') + part('membrane', cyto) + part('organelles', inner) + part('nucleus', nuc) + (surf ? part('surface', surf) : '') + (o.extra ? part('details', o.extra) : '');

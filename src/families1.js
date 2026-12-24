@@ -10,7 +10,7 @@
   const BCOL = [['blue', '#9cc6ea'], ['green', '#a9d6b0'], ['purple', '#c3b2e3'], ['peach', '#f3c6a8'], ['grey', '#c9d1d8']];
   // Cell spec: [name, tags, colour, cell options, extra svg(c, r) | null]
   const add = (name, tags, color, o, extra, variants = recolours(name, BCOL.filter(([, c]) => c !== color).slice(0, 3))) =>
-    subject(name, CAT, `${tags} immune cell`, color, VB, (c, r) => cell(c, r, { ...o, extra: extra ? extra(c, r) : o.extra }), variants, { zoom: 1.22 });
+    subject(name, CAT, `${tags} immune cell`, color, VB, (c, r) => cell(c, r, { ...o, extra: extra ? extra(c, r) : o.extra }), variants, { zoom: 1.3 });
 
   const ABS = (n, c = '#e8915a') => (cc, r) => { let s = ''; for (let k = 0; k < n; k++) { const a = -2.6 + k * (2.2 / Math.max(1, n - 1)); s += FK.simpleY(50 + Math.cos(a) * 36, 50 + Math.sin(a) * 36, (a * 180) / Math.PI + 90, c, L(c, 0.45), 0.9); } return s; };
   const BCR = { surf: 'ab', surfN: 9, surfC: '#4d6fb3' };
