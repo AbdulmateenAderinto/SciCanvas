@@ -289,7 +289,9 @@ let nativeSearchCache = null;
 function nativeSearchList() {
   if (!nativeSearchCache || nativeSearchCache.n !== ICONS.length) {
     const L = getIconLabels();
-    nativeSearchCache = { n: ICONS.length, list: ICONS.map((i) => labelEntry({ native: true, id: i.id, key: i.id, name: i.name, category: i.cat, tags: i.tags || '', license: 'built-in' }, L[i.id])) };
+    const nVar = new Map();
+    for (const i of ICONS) if (i.subject && i.subject !== i.id) nVar.set(i.subject, (nVar.get(i.subject) || 0) + 1);
+    nativeSearchCache = { n: ICONS.length, list: ICONS.map((i) => labelEntry({ native: true, id: i.id, key: i.id, name: i.name, category: i.cat, tags: i.tags || '', license: 'built-in', subject: i.subject, variants: nVar.get(i.id) || 0 }, L[i.id])) };
   }
   return nativeSearchCache.list;
 }
@@ -300,8 +302,11 @@ function nativeThumb(id) {
   if (!t) { const ic = ICON_MAP[id], vb = iconViewBox(id); t = `<svg viewBox="-4 -4 ${vb.w + 8} ${vb.h + 8}">${ic.draw(ic.color)}</svg>`; nativeThumbCache.set(id, t); }
   return t;
 }
+// Icon families (familykit.js): recolours and label variants share their subject's id. Search shows one tile per
+// subject, unless the words match a variant better than its subject (e.g. "IgG FITC"); "subject:<id>" lists them all.
 function searchIcons(query, { cat = 'All', limit = 240, field } = {}) {
   let q = query.toLowerCase().trim();
+  if (q.startsWith('subject:')) { const sid = query.trim().slice(8); const items = nativeSearchList().filter((i) => i.subject === sid); return { total: items.length, items }; }
   const syn = SYNONYMS[q] || SYNONYMS[q.replace(/s$/, '')];
   const words = q.split(/\s+/).filter(Boolean);
   const synWords = syn ? syn.split(/\s+/) : null;
@@ -313,6 +318,7 @@ function searchIcons(query, { cat = 'All', limit = 240, field } = {}) {
   else if (cat === 'Recent') { const rec = getRecentIcons(); all = rec.map((k) => all.find((i) => i.key === k)).filter(Boolean); }
   else if (cat === 'Soft style') all = all.filter((i) => i.category && i.category.startsWith('Soft'));
   else if (cat === 'Refined') all = all.filter((i) => i.category && i.category.startsWith('Refined'));
+  else if (cat === 'Catalogue') all = all.filter((i) => i.category && i.category.startsWith('Catalogue'));
   else if (cat.startsWith('lib:')) { const id = cat.slice(4); all = all.filter((i) => (id === 'builtin' ? i.native : i.pack === id)); }
   else if (cat.startsWith('phylo:')) { const [g, clade] = cat.slice(6).split('|'); all = all.filter((i) => i.pack === 'phylopic' && phyloGroup(i) === g && (!clade || i.category === clade)); }
   else if (cat !== 'All') all = all.filter((i) => i.category === cat);
@@ -330,10 +336,13 @@ function searchIcons(query, { cat = 'All', limit = 240, field } = {}) {
     };
     let s = score(words);
     if (s < 0 && synWords) { s = score(synWords); if (s >= 0) s = Math.min(s, 3.5) - 0.5; }
-    if (s >= 0) scored.push([s + (it.native ? 0.5 : 0) + (it.category && it.category.startsWith('Refined') ? 0.4 : 0) + (boost.has(it.category) ? 1 : 0) - (it.kb > 1024 ? 1 : 0) - (isNonCommercial(it.license) ? 0.3 : 0) - (it.pack === 'phylopic' && !name.startsWith(q) ? 3.5 : 0), it]);
+    if (s >= 0) scored.push([s + (it.native ? 0.5 : 0) + (it.category && it.category.startsWith('Refined') ? 0.4 : 0) + (it.category && it.category.startsWith('Catalogue') ? 0.5 : 0) + (boost.has(it.category) ? 1 : 0) - (it.kb > 1024 ? 1 : 0) - (isNonCommercial(it.license) ? 0.3 : 0) - (it.pack === 'phylopic' && !name.startsWith(q) ? 3.5 : 0), it]);
   }
   if (cat !== 'Recent') scored.sort((a, b) => b[0] - a[0]);
-  return { total: scored.length, items: scored.slice(0, limit).map((x) => x[1]) };
+  const baseScore = new Map();
+  for (const [s, it] of scored) if (it.subject && it.subject === it.id) baseScore.set(it.id, s);
+  const shown = scored.filter(([s, it]) => !it.subject || it.subject === it.id || (words.length && s > (baseScore.get(it.subject) ?? -Infinity)));
+  return { total: shown.length, items: shown.slice(0, limit).map((x) => x[1]) };
 }
 function bestIconFor(query) {
   const r = searchIcons(query, { limit: 1 });

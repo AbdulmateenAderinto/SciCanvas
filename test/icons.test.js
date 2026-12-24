@@ -57,7 +57,7 @@ test('drawings are stable (same icon, same picture every time)', () => {
 });
 
 test('new icon names are unique and do not repeat older icons', () => {
-  const older = new Set(A.ICONS.filter((i) => !(i.cat in NEW_CATS) && !i.refined).map((i) => i.name)); // refined icons are a parallel set
+  const older = new Set(A.ICONS.filter((i) => !(i.cat in NEW_CATS) && !i.refined && !i.family).map((i) => i.name)); // refined and catalogue (family) icons are parallel sets
   const seen = new Set();
   for (const ic of fresh) {
     assert.ok(!older.has(ic.name), `${ic.name} already existed`);

@@ -61,7 +61,7 @@ test('icon finish thins outlines, keeps ids, and can switch back to classic', ()
 
 test('library finds refined icons first and through the Refined chip', () => {
   const r = A.globals.searchIcons('T cell', { limit: 3 });
-  assert.ok(r.items.some((i) => i.category === 'Refined · Immune cells'));
+  assert.ok(r.items.some((i) => /^(Refined|Catalogue) · Immune cells$/.test(i.category))); // the Catalogue (familykit.js) is the newer generation of the Refined set
   const chip = A.globals.searchIcons('', { cat: 'Refined', limit: 9999 });
   assert.equal(chip.total, refined.length);
 });

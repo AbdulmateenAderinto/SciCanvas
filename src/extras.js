@@ -23,7 +23,8 @@ function renderLibrary() {
     else pic = `<img loading="lazy" decoding="async" src="${it.url}" alt="">`;
     const tip = it.native ? it.name : `${it.name} — ${it.author} (${LICENSE_NAMES[it.license] || it.license})${it.kb > 1024 ? ` · ${(it.kb / 1024).toFixed(1)} MB` : ''}`;
     const nc = isNonCommercial(it.license) ? '<em class="nc" title="Non-commercial licence">NC</em>' : '';
-    return `<div class="icon-cell" draggable="true" data-key="${esc(it.key)}" title="${esc(tip)}">${nc}<button class="fav${favs.has(it.key) ? ' on' : ''}" data-fav="${esc(it.key)}" title="Favourite">${favs.has(it.key) ? '★' : '☆'}</button>${pic}<span>${esc(it.name)}</span></div>`;
+    const vars = it.variants ? `<button class="variants" data-subject="${esc(it.id)}" title="Show the ${it.variants} colour and label variants">+${it.variants}</button>` : '';
+    return `<div class="icon-cell" draggable="true" data-key="${esc(it.key)}" title="${esc(tip)}">${nc}${vars}<button class="fav${favs.has(it.key) ? ' on' : ''}" data-fav="${esc(it.key)}" title="Favourite">${favs.has(it.key) ? '★' : '☆'}</button>${pic}<span>${esc(it.name)}</span></div>`;
   }).join('') || `<div class="note" style="grid-column:1/-1">${activeCat === '★ Favorites' ? 'No favourites yet — click the ☆ on any icon.' : activeCat === 'Recent' ? 'Icons you use will appear here.' : `No icons match “${esc(q)}”. Try a broader term, upload your own SVG, insert a structure from PubChem / PDB, or <a href="#" data-request-icon="${esc(q)}">request this icon</a>.`}</div>`;
   const foot = $('#libfoot');
   foot.innerHTML = '';
@@ -131,6 +132,8 @@ function setupLibrary() {
     if (req) { e.preventDefault(); requestContent('icon', req.dataset.requestIcon); return; }
     const f = e.target.closest('[data-fav]');
     if (f) { e.stopPropagation(); toggleFav(f.dataset.fav); renderLibrary(); return; }
+    const v = e.target.closest('[data-subject]');
+    if (v) { e.stopPropagation(); $('#search').value = `subject:${v.dataset.subject}`; libLimit = LIB_FIRST; renderLibrary(); return; }
     const c = e.target.closest('[data-key]');
     if (c) addIcon(c.dataset.key);
   });
