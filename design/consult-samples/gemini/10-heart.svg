@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Superior and Inferior Vena Cava (viewer's left / anatomical right) -->
+  <g id="vena-cava">
+    <!-- Inferior vena cava lower stub -->
+    <path d="M34,82 L34,98 C34,100.2 44,100.2 44,98 L44,86 Z"
+          fill="#6C92BA" stroke="#3B5B7D" stroke-width="1.4" stroke-linejoin="round"/>
+    <!-- Superior vena cava -->
+    <path d="M31.5,18 L43.5,18 L43.5,48 L31.5,48 Z"
+          fill="#7BA1C7" stroke="#3B5B7D" stroke-width="1.45" stroke-linejoin="round"/>
+    <path d="M40.5,19 L43,19 L43,47 L40.5,47 Z" fill="#6389B0"/>
+    <!-- Top lumen ellipse -->
+    <ellipse cx="37.5" cy="18" rx="6" ry="2.2" fill="#52769C" stroke="#3B5B7D" stroke-width="1.3"/>
+  </g>
+
+  <!-- Aortic arch & 3 superior branches (brachiocephalic, left common carotid, left subclavian) -->
+  <g id="aorta">
+    <!-- Three superior arterial branches -->
+    <path d="M51,21 L49,12.5 L54.5,11.5 L56.2,20 Z" fill="#D96B62" stroke="#823029" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M59,19.5 L59,10.8 L64.2,10.8 L64.2,19.5 Z" fill="#D96B62" stroke="#823029" stroke-width="1.35" stroke-linejoin="round"/>
+    <path d="M67.2,21 L69.5,12.5 L74.8,14 L72.2,22.8 Z" fill="#D96B62" stroke="#823029" stroke-width="1.35" stroke-linejoin="round"/>
+    <!-- Arching ascending & descending aorta -->
+    <path d="M48,50 C46,35 47,20 60.5,19 C74,18 81,27 80,44 L70,45 C70.5,33 67.5,29 61,29.5 C56.5,30 56,36 57.5,48 Z"
+          fill="#D96B62" stroke="#823029" stroke-width="1.55" stroke-linejoin="round"/>
+    <!-- Matte inner arch shadow -->
+    <path d="M60.5,29.5 C67.5,29 70.5,33 70,45 L73,44.6 C73.5,32 69.5,26.5 60.8,27 C55.5,27.3 54.5,34 55.8,47 L57.5,48 C56,36 56.5,30 60.5,29.5 Z"
+          fill="#BD524A"/>
+  </g>
+
+  <!-- Right and Left Atria (Auricles) -->
+  <g id="atria">
+    <!-- Right atrium (viewer's left) -->
+    <path d="M31.5,44 C24,48 22,58 25,67 C28,74 37,74 44,68 L45,45 Z"
+          fill="#C95D58" stroke="#823029" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Left auricle peeking under pulmonary trunk (viewer's right) -->
+    <path d="M77,42 C85,43 90,49 89,58 C88,63 82,65 76,63 L73,46 Z"
+          fill="#C95D58" stroke="#823029" stroke-width="1.45" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Pulmonary trunk & bifurcating pulmonary arteries -->
+  <g id="pulmonary-artery">
+    <!-- Right pulmonary artery passing behind aorta to viewer's left -->
+    <path d="M51,33.5 L39,34 L39,41.5 L51,41 Z" fill="#7CA1C7" stroke="#3B5B7D" stroke-width="1.35" stroke-linejoin="round"/>
+    <!-- Main pulmonary trunk curving up-right -->
+    <path d="M50,60 C49,47 54,34 67,33 L82,34.5 L81.5,42.5 L68.5,42 C62.5,42 60,48 61,59 Z"
+          fill="#85AAD0" stroke="#3B5B7D" stroke-width="1.45" stroke-linejoin="round"/>
+    <!-- Left pulmonary artery opening -->
+    <ellipse cx="81.8" cy="38.5" rx="2.1" ry="4" fill="#52769C" stroke="#3B5B7D" stroke-width="1.25"/>
+  </g>
+
+  <!-- Muscular ventricles (asymmetric myocardium with anatomical left apex) -->
+  <g id="ventricles">
+    <path d="M44,53
+             C52,51 64,51 74,52.5
+             C85,54.5 92.5,63.5 91.5,75.5
+             C90.5,87.5 80.5,99.5 68.5,105.5
+             C64.5,107.5 59.5,107 55,104.5
+             C41,97 29.5,85 27.5,71
+             C26.2,61.5 34,55 44,53 Z"
+          fill="#D6655F" stroke="#823029" stroke-width="1.65" stroke-linejoin="round"/>
+    <!-- Matte lateral/apex myocardium volume shadow -->
+    <path d="M90,74 C89,86 79.5,98 67.8,104 C64,106 59.5,105.5 55.2,103.2 C43.5,97 34,88 30,77 C37,87 48,95.5 61.5,98.5 C74,101 84.5,91 88.5,78 C89.2,76.5 89.7,75.2 90,74 Z"
+          fill="#BE4F49"/>
+    <!-- Subtle anterior right-ventricle light plane (matte, not gloss) -->
+    <path d="M35,64 C41,58 50,56.5 57,57.5 C51,61.5 46,68.5 43,78 C37.5,74.5 34.2,69.5 35,64 Z"
+          fill="#E07C75"/>
+  </g>
+
+  <!-- Epicardial coronary vessels along the anterior interventricular sulcus -->
+  <g id="coronary-vessels" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Anterior interventricular (LAD) artery -->
+    <path d="M58.5,56 C60,65 61.5,76 64.5,87 C66,92.5 67.2,97 67.5,101"
+          stroke="#9E2723" stroke-width="1.6"/>
+    <path d="M61,69 C66,71.5 72,72 78,70.5" stroke="#9E2723" stroke-width="1.15"/>
+    <path d="M63,80 C68.5,82.5 73.5,83 78.5,81" stroke="#9E2723" stroke-width="1.1"/>
+    <path d="M60.2,65 C55,67 50.5,69.5 46,72.5" stroke="#9E2723" stroke-width="1.1"/>
+    <!-- Great cardiac vein accompanying LAD -->
+    <path d="M61.5,57 C63,65.5 64.5,76 67.2,86.5 C68.5,91.5 69.5,95.5 69.8,98.5"
+          stroke="#496F99" stroke-width="1.25"/>
+    <path d="M64.2,73 C68.5,75.5 73,76 77.5,75" stroke="#496F99" stroke-width="0.95"/>
+  </g>
+</svg>

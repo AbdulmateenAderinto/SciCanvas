@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Flowering Arabidopsis thaliana with basal rosette, siliques and racemes</title>
+  <g id="back-leaves">
+    <g transform="translate(58 97) rotate(-134) scale(0.95 1)" id="back-leaf-01">
+      <path fill="#69AA71" stroke="#427E51" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#549967" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+    <g transform="translate(58 96) rotate(-100) scale(0.76 0.95)" id="back-leaf-02">
+      <path fill="#8ABD73" stroke="#50884D" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#6EA85F" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+    <g transform="translate(60 97) rotate(-54) scale(0.94 0.95)" id="back-leaf-03">
+      <path fill="#62A86A" stroke="#427E51" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#4C935C" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+  </g>
+  <g id="flowering-stems" stroke="#568B52">
+    <path stroke-width="2.25" d="M59 98C59 77 64 64 60 47C58 35 58 30 63 17"/>
+    <path stroke-width="1.65" d="M60 79C54 73 42 67 37 55Q34 48 32 39M61 63C70 58 79 56 84 42Q86 38 88 33M60 49L49 40M59 39L69 32M59 31L52 25M61 25L76 16M63 18L62 12M63 18L68 13M84 43L83 33M86 39L94 36M36 51L24 43M34 45L40 40M32 39L27 35"/>
+    <path stroke-width="1.1" d="M88 34L91 28M32 40L34 33M81 49L96 47M76 54L70 48M61 60L51 55M41 61L25 57M68 58L73 55"/>
+  </g>
+  <g id="cauline-leaves" stroke="#508448" stroke-width="1.05">
+    <path fill="#7AB36A" d="M60 83C53 80 46 75 46 62Q59 69 60 83ZM61 68Q62 57 78 56Q73 66 61 68Z"/>
+    <path stroke="#CAE2A2" stroke-width=".8" d="M58 80L49 68M63 66L74 58"/>
+  </g>
+  <g id="siliques">
+    <g transform="translate(49 40) rotate(-32) scale(0.72)" id="silique-01">
+      <path d="M0 0V-19" stroke-width="1.2" stroke="#59804A"/>
+      <path fill="#A1C469" stroke="#608C4C" stroke-width=".95" d="M0 -2C-2 -3 -1.5 -14 0 -18C1.5 -14 2 -3 0 -2Z"/>
+    </g>
+    <g transform="translate(69 32) rotate(47) scale(0.64)" id="silique-02">
+      <path d="M0 0V-19" stroke-width="1.2" stroke="#59804A"/>
+      <path fill="#A1C469" stroke="#608C4C" stroke-width=".95" d="M0 -2C-2 -3 -1.5 -14 0 -18C1.5 -14 2 -3 0 -2Z"/>
+    </g>
+    <g transform="translate(51 55) rotate(-19) scale(0.57)" id="silique-03">
+      <path d="M0 0V-19" stroke-width="1.2" stroke="#59804A"/>
+      <path fill="#A1C469" stroke="#608C4C" stroke-width=".95" d="M0 -2C-2 -3 -1.5 -14 0 -18C1.5 -14 2 -3 0 -2Z"/>
+    </g>
+    <g transform="translate(96 47) rotate(58) scale(0.95)" id="silique-04">
+      <path d="M0 0V-19" stroke-width="1.2" stroke="#59804A"/>
+      <path fill="#A1C469" stroke="#608C4C" stroke-width=".95" d="M0 -2C-2 -3 -1.5 -14 0 -18C1.5 -14 2 -3 0 -2Z"/>
+    </g>
+    <g transform="translate(25 57) rotate(-51) scale(0.88)" id="silique-05">
+      <path d="M0 0V-19" stroke-width="1.2" stroke="#59804A"/>
+      <path fill="#A1C469" stroke="#608C4C" stroke-width=".95" d="M0 -2C-2 -3 -1.5 -14 0 -18C1.5 -14 2 -3 0 -2Z"/>
+    </g>
+    <g transform="translate(70 48) rotate(23) scale(0.69)" id="silique-06">
+      <path d="M0 0V-19" stroke-width="1.2" stroke="#59804A"/>
+      <path fill="#A1C469" stroke="#608C4C" stroke-width=".95" d="M0 -2C-2 -3 -1.5 -14 0 -18C1.5 -14 2 -3 0 -2Z"/>
+    </g>
+  </g>
+  <g id="buds" fill="#A5C66C" stroke="#698F46" stroke-width=".95">
+    <ellipse cx="62" cy="10.2" rx="2.2" ry="3.2" transform="rotate(-12 62 10.2)"/>
+    <ellipse cx="69" cy="11.7" rx="2" ry="2.9" transform="rotate(34 69 11.7)"/>
+    <ellipse cx="91.5" cy="27" rx="2.1" ry="3.1" transform="rotate(27 91.5 27)"/>
+    <ellipse cx="27" cy="34" rx="1.9" ry="2.8" transform="rotate(-30 27 34)"/>
+    <ellipse cx="34" cy="32" rx="2" ry="2.7" transform="rotate(11 34 32)"/>
+  </g>
+  <g id="flowers">
+    <g transform="translate(51 21) rotate(32) scale(1.1)" id="flower-01">
+      <path fill="#FFFEF4" stroke="#99A78C" stroke-width="1.05" d="M0 -1C-8 -9 8 -9 0 -1ZM1 0C9 -8 9 8 1 0ZM0 1C8 9 -8 9 0 1ZM-1 0C-9 8 -9 -8 -1 0Z"/>
+      <circle r="1.95" fill="#FACD59" stroke="#D49D34" stroke-width=".9"/>
+    </g>
+    <g transform="translate(76 16) rotate(26) scale(0.93)" id="flower-02">
+      <path fill="#FFFEF4" stroke="#99A78C" stroke-width="1.05" d="M0 -1C-8 -9 8 -9 0 -1ZM1 0C9 -8 9 8 1 0ZM0 1C8 9 -8 9 0 1ZM-1 0C-9 8 -9 -8 -1 0Z"/>
+      <circle r="1.95" fill="#FACD59" stroke="#D49D34" stroke-width=".9"/>
+    </g>
+    <g transform="translate(24 43) rotate(26) scale(0.9)" id="flower-03">
+      <path fill="#FFFEF4" stroke="#99A78C" stroke-width="1.05" d="M0 -1C-8 -9 8 -9 0 -1ZM1 0C9 -8 9 8 1 0ZM0 1C8 9 -8 9 0 1ZM-1 0C-9 8 -9 -8 -1 0Z"/>
+      <circle r="1.95" fill="#FACD59" stroke="#D49D34" stroke-width=".9"/>
+    </g>
+    <g transform="translate(39 40) rotate(15) scale(0.87)" id="flower-04">
+      <path fill="#FFFEF4" stroke="#99A78C" stroke-width="1.05" d="M0 -1C-8 -9 8 -9 0 -1ZM1 0C9 -8 9 8 1 0ZM0 1C8 9 -8 9 0 1ZM-1 0C-9 8 -9 -8 -1 0Z"/>
+      <circle r="1.95" fill="#FACD59" stroke="#D49D34" stroke-width=".9"/>
+    </g>
+    <g transform="translate(83 33) rotate(42) scale(1)" id="flower-05">
+      <path fill="#FFFEF4" stroke="#99A78C" stroke-width="1.05" d="M0 -1C-8 -9 8 -9 0 -1ZM1 0C9 -8 9 8 1 0ZM0 1C8 9 -8 9 0 1ZM-1 0C-9 8 -9 -8 -1 0Z"/>
+      <circle r="1.95" fill="#FACD59" stroke="#D49D34" stroke-width=".9"/>
+    </g>
+    <g transform="translate(96 35) rotate(15) scale(0.88)" id="flower-06">
+      <path fill="#FFFEF4" stroke="#99A78C" stroke-width="1.05" d="M0 -1C-8 -9 8 -9 0 -1ZM1 0C9 -8 9 8 1 0ZM0 1C8 9 -8 9 0 1ZM-1 0C-9 8 -9 -8 -1 0Z"/>
+      <circle r="1.95" fill="#FACD59" stroke="#D49D34" stroke-width=".9"/>
+    </g>
+  </g>
+  <g id="basal-rosette">
+    <g transform="translate(57 97) rotate(-159) scale(1.16 1.15)" id="outer-leaf-01">
+      <path fill="#88BC70" stroke="#4D8649" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#68A55A" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+    <g transform="translate(60 97) rotate(-24) scale(1.16 1.16)" id="outer-leaf-02">
+      <path fill="#8DC175" stroke="#4D8649" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#70AB5F" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+    <g transform="translate(59 97) rotate(174) scale(1.03 1.05)" id="outer-leaf-03">
+      <path fill="#5DA06B" stroke="#3C7950" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#488B59" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+    <g transform="translate(61 98) rotate(8) scale(1.06 1.08)" id="outer-leaf-04">
+      <path fill="#68A96E" stroke="#427E51" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#4F945B" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+    <g transform="translate(59 96) rotate(157) scale(0.74 .98)" id="outer-leaf-05">
+      <path fill="#85BC6E" stroke="#4D8649" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#66A65C" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+    <g transform="translate(58 96) rotate(23) scale(0.75 1)" id="outer-leaf-06">
+      <path fill="#82B765" stroke="#4B8147" stroke-width="1.15" d="M0 1Q7 1 11 4L16 6L16 4.5Q20 7 24 7.5L23.5 6Q27 8 31 7.7C40 7 44 1 42 -3C40 -8 31 -10 25 -7L25 -8.5Q20 -8 16 -5L16 -6.5C12 -5 9 -1 0 -1Z"/>
+      <path fill="#65A158" d="M7 0Q18 -2 25 -1Q36 -1 42 -2C42 2 37 8 25 6L21.5 4.5L22 6.5L14.5 3.4L14.5 4.8Z"/>
+      <path stroke="#D3E5AD" stroke-width="1.05" d="M2 0Q18 -2 37 -1.5M16 -1L22 -5.5M23 -1L28 4M28 -1.5L32 -5.5"/>
+    </g>
+    <path fill="#98C775" stroke="#518648" stroke-width="1.1" d="M59 99Q45 96 46 87Q53 84 59 95Q63 86 70 88Q72 97 59 99Z"/>
+    <path stroke="#D8E9AE" stroke-width=".85" d="M50 90L59 98L67 90"/>
+  </g>
+</svg>

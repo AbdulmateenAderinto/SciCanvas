@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>IgG with paired heavy and light chains</title>
+  <g id="immunoglobulin" transform="translate(3.6 3.6) scale(.94)">
+    <g id="inter-heavy-disulfides" stroke="#C58634" stroke-width="2.15">
+      <path d="M56 56.5H64M56 61H64"/>
+    </g>
+    <g id="left-half">
+      <g id="left-hinge" stroke="#4469A0" stroke-width="3">
+        <path d="M47 47C50 52 56.5 51 56.5 57V61Q56.5 66 51 70"/>
+      </g>
+      <g transform="translate(49 51) rotate(-39)" id="left-fab">
+        <path stroke="#486DA3" stroke-width="2.6" d="M0 -26V-17"/>
+        <path stroke="#418F91" stroke-width="2.6" d="M-17 -26V-17"/>
+        <path stroke="#C58634" stroke-width="2.2" d="M-13 -7H-4"/>
+        <g id="left-heavy-arm" fill="#799ED7" stroke="#42659E" stroke-width="1.3">
+          <path d="M-6.9 -39Q-6.8 -44 -2 -44L3 -45Q8 -45 7.7 -38L7 -30Q6 -24 2 -23L-2 -23Q-7 -24 -7 -30Z"/>
+          <path d="M-7 -14Q-7 -20 -2 -20H1Q6 -20 7 -14L7 -7Q7 -1 2 0L-2 0Q-6 0 -7 -6Z"/>
+        </g>
+        <path fill="#587FBE" d="M5 -44Q8 -44 7 -37L6 -30Q5 -23 0 -24Q4 -27 4 -33ZM4 -19Q7 -18 6.3 -8Q7 -1 1 -1Q4 -6 3 -11Q3 -15 4 -19Z"/>
+        <g id="left-light-chain" fill="#85CEC3" stroke="#3B8F8C" stroke-width="1.25">
+          <path d="M-24 -39Q-24 -44 -20 -44L-15 -43Q-10 -43 -10 -38L-10 -30Q-10 -24 -15 -23L-19 -23Q-24 -23 -24 -30Z"/>
+          <path d="M-24 -14Q-24 -20 -19 -20H-15Q-10 -20 -10 -14L-10 -7Q-11 -1 -15 -1L-19 -1Q-23 -1 -24 -7Z"/>
+        </g>
+        <path fill="#61B1AB" d="M-14 -42Q-10 -42 -11 -35V-30Q-11 -24 -17 -24Q-13 -27 -14 -34ZM-14 -19Q-10 -18 -11 -13V-9Q-11 -2 -17 -2Q-13 -6 -14 -13Z"/>
+      </g>
+      <g id="left-fc" stroke="#42659E">
+        <path stroke-width="2.7" d="M50.5 84L51.5 91"/>
+        <g fill="#779BD3" stroke-width="1.3" id="left-constant-domains">
+          <path d="M44 70C45 65 49 64 54 66C58 68 57 72 56.5 76L56 81Q55 87 50 86L47 85C41 84 42 78 44 70Z"/>
+          <path d="M45 95Q45 89 50 89H53Q58 89 58.5 95V104Q58 110 53 110H50Q45 110 45 104Z"/>
+        </g>
+      </g>
+      <path fill="#587FBE" d="M54 67Q57 68 55.5 77L55 81Q54 87 48 85Q52 83 52 77ZM54 90Q58 91 57.6 98L57.6 104Q57 110 51 109Q55 107 54 100Z"/>
+    </g>
+    <g id="right-half" transform="translate(120 0) scale(-1 1)">
+      <g id="right-hinge" stroke="#4469A0" stroke-width="3">
+        <path d="M47 47C50 52 56.5 51 56.5 57V61Q56.5 66 51 70"/>
+      </g>
+      <g transform="translate(49 51) rotate(-39)" id="right-fab">
+        <path stroke="#486DA3" stroke-width="2.6" d="M0 -26V-17"/>
+        <path stroke="#418F91" stroke-width="2.6" d="M-17 -26V-17"/>
+        <path stroke="#C58634" stroke-width="2.2" d="M-13 -7H-4"/>
+        <g id="right-heavy-arm" fill="#799ED7" stroke="#42659E" stroke-width="1.3">
+          <path d="M-6.9 -39Q-6.8 -44 -2 -44L3 -45Q8 -45 7.7 -38L7 -30Q6 -24 2 -23L-2 -23Q-7 -24 -7 -30Z"/>
+          <path d="M-7 -14Q-7 -20 -2 -20H1Q6 -20 7 -14L7 -7Q7 -1 2 0L-2 0Q-6 0 -7 -6Z"/>
+        </g>
+        <path fill="#587FBE" d="M5 -44Q8 -44 7 -37L6 -30Q5 -23 0 -24Q4 -27 4 -33ZM4 -19Q7 -18 6.3 -8Q7 -1 1 -1Q4 -6 3 -11Q3 -15 4 -19Z"/>
+        <g id="right-light-chain" fill="#85CEC3" stroke="#3B8F8C" stroke-width="1.25">
+          <path d="M-24 -39Q-24 -44 -20 -44L-15 -43Q-10 -43 -10 -38L-10 -30Q-10 -24 -15 -23L-19 -23Q-24 -23 -24 -30Z"/>
+          <path d="M-24 -14Q-24 -20 -19 -20H-15Q-10 -20 -10 -14L-10 -7Q-11 -1 -15 -1L-19 -1Q-23 -1 -24 -7Z"/>
+        </g>
+        <path fill="#61B1AB" d="M-14 -42Q-10 -42 -11 -35V-30Q-11 -24 -17 -24Q-13 -27 -14 -34ZM-14 -19Q-10 -18 -11 -13V-9Q-11 -2 -17 -2Q-13 -6 -14 -13Z"/>
+      </g>
+      <g id="right-fc" stroke="#42659E">
+        <path stroke-width="2.7" d="M50.5 84L51.5 91"/>
+        <g fill="#779BD3" stroke-width="1.3" id="right-constant-domains">
+          <path d="M44 70C45 65 49 64 54 66C58 68 57 72 56.5 76L56 81Q55 87 50 86L47 85C41 84 42 78 44 70Z"/>
+          <path d="M45 95Q45 89 50 89H53Q58 89 58.5 95V104Q58 110 53 110H50Q45 110 45 104Z"/>
+        </g>
+      </g>
+      <path fill="#587FBE" d="M54 67Q57 68 55.5 77L55 81Q54 87 48 85Q52 83 52 77ZM54 90Q58 91 57.6 98L57.6 104Q57 110 51 109Q55 107 54 100Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Lungs and bronchial tree, anterior view</title>
+  <g id="right-lung">
+    <path fill="#EDAAA4" stroke="#B86469" stroke-width="1.4" d="M39 19C29 21 18 38 12 56C8 69 5 87 8 99C10 107 15 109 24 105C33 101 49 102 52 94C57 82 52 68 52 56C52 44 54 16 39 19Z"/>
+    <path fill="#E29290" d="M15 68Q35 64 51.5 67C52 76 55 86 51 94Q42 99 37 99Z"/>
+    <path fill="#D97D80" d="M11 62Q21 76 44 98Q31 101 23 105C2 113 7 78 11 62Z"/>
+    <path id="right-fissures" stroke="#B86469" stroke-width="1.15" d="M15 68Q35 64 52 67M10.5 62Q23 80 44 98"/>
+    <path fill="#C96E75" d="M12 103C27 102 36 93 52 90C53 100 36 99 24 104Q16 107 12 103Z"/>
+  </g>
+  <g id="left-lung">
+    <path fill="#EDAAA4" stroke="#B86469" stroke-width="1.4" d="M79 19C90 18 102 39 108 58C113 74 115 94 110 102C106 110 98 106 88 103C77 100 66 100 65 94C64 88 75 89 75 81C75 74 67 72 67 60C67 44 66 20 79 19Z"/>
+    <path fill="#E18B8B" d="M110 64Q94 86 73 98C84 100 103 109 108 103C114 97 113 79 110 64Z"/>
+    <path id="left-fissure" stroke="#B86469" stroke-width="1.15" d="M110 63Q94 86 73 98"/>
+    <path fill="#CE7379" d="M67 94C78 92 99 103 107 103C105 107 99 105 88 102Q67 98 67 94Z"/>
+  </g>
+  <g id="segmental-bronchi" stroke="#FFEAD2" stroke-width="2.65">
+    <path d="M41 48Q31 45 33 34M33.5 41L27 40M39 55L26 52L20 56M28 52L25 47M34 58L26 64L17 64M26 64L23 72M38 63L31 78L21 87M31 78L32 88M37 66L43 74L41 84"/>
+    <path d="M80 48Q87 42 84 32M85 40L91 37M82 54L93 48L96 43M92 49L100 53M85 60L98 60L103 64M88 67L99 71L103 78M88 66L94 81L99 86M84 66L83 77L86 85"/>
+  </g>
+  <g id="lobar-bronchi" stroke="#C8856E" stroke-width="5.2">
+    <path d="M48 48Q40 46 36 41M41 56Q31 57 25 62M42 55Q36 64 36 73M71 48Q80 48 85 41M78 54Q88 58 91 66M80 56Q82 62 81 69"/>
+    <path stroke="#F8D6B8" stroke-width="3.6" d="M48 48Q40 46 36 41M41 56Q31 57 25 62M42 55Q36 64 36 73M71 48Q80 48 85 41M78 54Q88 58 91 66M80 56Q82 62 81 69"/>
+  </g>
+  <g id="trachea-and-main-bronchi">
+    <path fill="#F5D5B7" stroke="#BA896E" stroke-width="1.25" d="M53.5 9Q60 7 66.5 9V33C66.5 37 71 39 75 42L85 51C88 54 84 59 81 57L63 45Q60 43 58 46L43 59C39 62 35 58 37 54L50 39Q53.5 36 53.5 32Z"/>
+    <path fill="#E4B697" d="M63 10L66 10V33Q66 37 70 39L82 50L69 42Q63 39 63 33Z"/>
+    <g id="cartilage" stroke="#C39375" stroke-width="1.15">
+      <path transform="translate(0 0)" d="M54 10Q60 11.6 66 10"/>
+      <path transform="translate(0 4.6)" d="M54 10Q60 11.6 66 10"/>
+      <path transform="translate(0 9.2)" d="M54 10Q60 11.6 66 10"/>
+      <path transform="translate(0 13.799999999999999)" d="M54 10Q60 11.6 66 10"/>
+      <path transform="translate(0 18.4)" d="M54 10Q60 11.6 66 10"/>
+      <path transform="translate(0 23)" d="M54 10Q60 11.6 66 10"/>
+      <path transform="translate(0 27.599999999999998)" d="M54 10Q60 11.6 66 10"/>
+      <path d="M51 39L57 44M48 42L54 47M45 45L51 50M42 49L47 53M39 53L44 56M68 39L63 44M71.5 41L67 47M75 44L70.5 49.5M78.5 47L74 52M82 50L78 54.5"/>
+    </g>
+  </g>
+</svg>

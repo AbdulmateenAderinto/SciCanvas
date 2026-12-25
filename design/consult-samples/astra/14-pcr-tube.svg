@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Closed thin-walled 0.2 mL PCR tube</title>
+  <g id="tube">
+    <path fill="#E9F3F7" stroke="#7193A9" stroke-width="1.35" d="M44 27H76V42Q76 45 75.4 49L64 102Q63 108 60 108Q57 108 56 102L44.6 49Q44 46 44 42Z"/>
+    <path fill="#C9DFE9" d="M69 29H75V45L63 103Q62 107 59 107L68.5 46Z"/>
+    <path stroke="#B0CCD9" stroke-width=".8" d="M46 31V43Q46 46 46.5 49L57.7 102Q60 110 62.3 102L73.5 49Q74 46 74 43V31"/>
+    <path fill="#BCD3DF" d="M44.8 28H75.2V34Q60 38 44.8 34Z"/>
+    <path stroke="#99BACA" stroke-width="1" d="M44.5 44Q60 48 75.5 44"/>
+  </g>
+  <g id="reaction-mix">
+    <path fill="#F7C06B" stroke="#C68B3F" stroke-width="1" d="M52.05 75H67.95L62.2 102Q60 109 57.8 102Z"/>
+    <path fill="#EDAA53" d="M63.7 76H67.2L61.6 102Q61 104 60 104.5Z"/>
+    <ellipse cx="60" cy="75" rx="7.95" ry="1.9" fill="#FFE1A1" stroke="#C68B3F" stroke-width=".95"/>
+  </g>
+  <g id="hinge" fill="#B3D1DF" stroke="#7193A9" stroke-width="1.15">
+    <path d="M77 19C89 19 89 30 77 30V27Q86 25 77 23Z"/>
+  </g>
+  <g id="rim" stroke="#7193A9" stroke-width="1.1">
+    <path fill="#C8DFE8" d="M41.5 25V29C41.5 34 78.5 34 78.5 29V25Z"/>
+    <path fill="#DBEAF1" d="M46 26V32Q60 35 74 32V26Z"/>
+  </g>
+  <g id="flat-cap" stroke="#7193A9" stroke-width="1.2">
+    <path fill="#B5D3E1" d="M41 17H79V24C79 30.5 41 30.5 41 24L34 23V20L41 19Z"/>
+    <path fill="#DEEEF5" stroke-width=".9" d="M41 17L34 18.5V21.5L44 22L47 19Z"/>
+    <ellipse cx="60" cy="17" rx="19" ry="4.25" fill="#F2F8FA"/>
+    <ellipse cx="60" cy="17" rx="15" ry="2.65" fill="#DEEEF5" stroke="#A9C6D4" stroke-width=".8"/>
+  </g>
+</svg>
