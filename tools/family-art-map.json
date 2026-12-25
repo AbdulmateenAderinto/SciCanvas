@@ -1,0 +1,802 @@
+{
+ "r-12-well-culture-plate": [
+  "bioicons",
+  "12 well plate"
+ ],
+ "r-24-well-culture-plate": [
+  "bioicons",
+  "24 well plate"
+ ],
+ "r-48-well-culture-plate": [
+  "bioicons",
+  "48 well plate"
+ ],
+ "r-6-well-culture-plate": [
+  "bioicons",
+  "6 well plate cell culture"
+ ],
+ "r-96-well-plate-2": [
+  "bioicons",
+  "96 well plate"
+ ],
+ "r-acinar-cell": [
+  "reactome",
+  "Acinar cell"
+ ],
+ "r-actin-filament": [
+  "reactome",
+  "Actin filament"
+ ],
+ "r-adherens-junction": [
+  "reactome",
+  "Adherens junction"
+ ],
+ "r-adrenal-gland": [
+  "reactome",
+  "Kidneys and Adrenal glands"
+ ],
+ "r-agarose-gel-with-bands": [
+  "bioicons",
+  "agarose gel"
+ ],
+ "r-ampoule": [
+  "bioicons",
+  "Medical ampoule"
+ ],
+ "r-analytical-balance-2": [
+  "bioicons",
+  "scale"
+ ],
+ "r-anaphase": [
+  "reactome",
+  "Mitotic Anaphase"
+ ],
+ "r-aorta": [
+  "bioicons",
+  "aorta"
+ ],
+ "r-apoptotic-cell-2": [
+  "reactome",
+  "Apoptotic cell"
+ ],
+ "r-autoclave": [
+  "bioicons",
+  "autoclave"
+ ],
+ "r-basophil-2": [
+  "reactome",
+  "Basophil"
+ ],
+ "r-beaker-2": [
+  "bioicons",
+  "Beakers"
+ ],
+ "r-beige-adipocyte": [
+  "reactome",
+  "Beige adipocyte"
+ ],
+ "r-benchtop-centrifuge": [
+  "bioicons",
+  "centrifuge"
+ ],
+ "r-bioreactor": [
+  "bioicons",
+  "bioreactor"
+ ],
+ "r-biosafety-cabinet-2": [
+  "bioicons",
+  "cleanbench"
+ ],
+ "r-bladder": [
+  "bioicons",
+  "bladder"
+ ],
+ "r-blastocyst": [
+  "reactome",
+  "Blastocyst"
+ ],
+ "r-blood-flow": [
+  "bioicons",
+  "blood flow"
+ ],
+ "r-blood-vessel": [
+  "reactome",
+  "Blood vessel 1"
+ ],
+ "r-blood-vessel-cross-section": [
+  "reactome",
+  "Blood vessel 1"
+ ],
+ "r-brain-side-view": [
+  "bioicons",
+  "brain 1"
+ ],
+ "r-brown-adipocyte": [
+  "reactome",
+  "Brown adipocyte"
+ ],
+ "r-buchner-funnel": [
+  "bioicons",
+  "buechnerfunnel"
+ ],
+ "r-bunsen-burner": [
+  "bioicons",
+  "bunsen burner"
+ ],
+ "r-burette": [
+  "bioicons",
+  "burette glass"
+ ],
+ "r-capillary": [
+  "bioicons",
+  "capillary"
+ ],
+ "r-cardiac-muscle-tissue": [
+  "bioicons",
+  "cardiac muscle cell"
+ ],
+ "r-cell-scraper": [
+  "bioicons",
+  "cell scraper"
+ ],
+ "r-cell-sorter-facs": [
+  "bioicons",
+  "flow cytometer cell sorter"
+ ],
+ "r-centrosome-2": [
+  "reactome",
+  "Centrosome maturation"
+ ],
+ "r-clathrin-coated-pit": [
+  "reactome",
+  "Clathrin coated pit"
+ ],
+ "r-co2-incubator-2": [
+  "bioicons",
+  "incubator"
+ ],
+ "r-collagen-triple-helix": [
+  "reactome",
+  "Triple Helix Formation of Collagen"
+ ],
+ "r-collecting-duct-principal-cell": [
+  "reactome",
+  "Collecting duct cell"
+ ],
+ "r-confocal-microscope-2": [
+  "bioicons",
+  "confocal scanning laser microscope CSLM"
+ ],
+ "r-conical-tube-15-ml": [
+  "bioicons",
+  "falcon 15"
+ ],
+ "r-conical-tube-50-ml-2": [
+  "bioicons",
+  "50 falcon"
+ ],
+ "r-cotton-swab": [
+  "bioicons",
+  "bacteria culture cotton swap"
+ ],
+ "r-cryogenic-storage-tank": [
+  "bioicons",
+  "ln2 tank"
+ ],
+ "r-culture-dish-100-mm": [
+  "bioicons",
+  "CC dish"
+ ],
+ "r-culture-dish-35-mm": [
+  "bioicons",
+  "CC dish sideview"
+ ],
+ "r-culture-medium-bottle": [
+  "bioicons",
+  "blue bottle"
+ ],
+ "r-desmosome": [
+  "bioicons",
+  "spot desmosome 1"
+ ],
+ "r-digital-thermometer": [
+  "bioicons",
+  "thermometer"
+ ],
+ "r-distillation-apparatus": [
+  "bioicons",
+  "distillation"
+ ],
+ "r-dna-sequencer-benchtop": [
+  "bioicons",
+  "DNA sequencer"
+ ],
+ "r-ear": [
+  "bioicons",
+  "ear"
+ ],
+ "r-ear-cross-section": [
+  "bioicons",
+  "ear"
+ ],
+ "r-embryonic-stem-cell-colony": [
+  "bioicons",
+  "stem cell colony"
+ ],
+ "r-endothelial-cell": [
+  "reactome",
+  "Endothelial cell"
+ ],
+ "r-enterocyte": [
+  "reactome",
+  "Enterocyte"
+ ],
+ "r-eosinophil-2": [
+  "bioicons",
+  "eosinophil"
+ ],
+ "r-erlenmeyer-flask-2": [
+  "bioicons",
+  "1000 ml Erlenmeyer flask"
+ ],
+ "r-eye": [
+  "bioicons",
+  "eye"
+ ],
+ "r-eye-cross-section": [
+  "bioicons",
+  "eye"
+ ],
+ "r-femur": [
+  "reactome",
+  "Femur"
+ ],
+ "r-fibroblast-2": [
+  "bioicons",
+  "fibroblast 4"
+ ],
+ "r-floor-centrifuge": [
+  "bioicons",
+  "centrifuge big"
+ ],
+ "r-flow-cytometer-2": [
+  "bioicons",
+  "flow cytometer cell sorter"
+ ],
+ "r-foam-cell": [
+  "bioicons",
+  "foam cell 2"
+ ],
+ "r-follicular-dendritic-cell": [
+  "reactome",
+  "Follicular dendritic cell"
+ ],
+ "r-freezer-20-c": [
+  "bioicons",
+  "freezer"
+ ],
+ "r-fruit-fly-drosophila": [
+  "bioicons",
+  "fruit fly"
+ ],
+ "r-funnel": [
+  "bioicons",
+  "funnel glass"
+ ],
+ "r-gallbladder": [
+  "reactome",
+  "Gallbladder"
+ ],
+ "r-gap-junction": [
+  "bioicons",
+  "gap junction 1"
+ ],
+ "r-gastrula": [
+  "reactome",
+  "Gastrula"
+ ],
+ "r-gastrulation": [
+  "reactome",
+  "Gastrulation"
+ ],
+ "r-gel-electrophoresis-tank": [
+  "bioicons",
+  "electrophoresis chamber"
+ ],
+ "r-glass-rod": [
+  "bioicons",
+  "glass rod"
+ ],
+ "r-glass-slide": [
+  "bioicons",
+  "glassslide top"
+ ],
+ "r-golgi-apparatus-2": [
+  "reactome",
+  "Golgi apparatus"
+ ],
+ "r-heart": [
+  "bioicons",
+  "heart"
+ ],
+ "r-heart-2": [
+  "bioicons",
+  "heart"
+ ],
+ "r-heart-chambers": [
+  "bioicons",
+  "heart chambers visible"
+ ],
+ "r-heart-cross-section": [
+  "bioicons",
+  "heart"
+ ],
+ "r-heart-valves": [
+  "bioicons",
+  "heart valves"
+ ],
+ "r-hepatocyte": [
+  "reactome",
+  "Hepatocyte"
+ ],
+ "r-hplc": [
+  "bioicons",
+  "Agilent HPLC"
+ ],
+ "r-illumina-sequencer-production": [
+  "bioicons",
+  "genomesequencer 1"
+ ],
+ "r-induced-pluripotent-stem-cell": [
+  "bioicons",
+  "pluripotent stem cell"
+ ],
+ "r-infected-cell": [
+  "reactome",
+  "Infected cell"
+ ],
+ "r-inoculating-loop": [
+  "bioicons",
+  "bacteria culture loop"
+ ],
+ "r-intermediate-filament": [
+  "bioicons",
+  "intermediate filament"
+ ],
+ "r-inverted-microscope-2": [
+  "bioicons",
+  "inverted microscope"
+ ],
+ "r-islet-of-langerhans": [
+  "bioicons",
+  "langerhans islet pancreas"
+ ],
+ "r-keratin-filament": [
+  "reactome",
+  "Keratin filament"
+ ],
+ "r-keratinocyte": [
+  "bioicons",
+  "keratinocyte 1"
+ ],
+ "r-kidney": [
+  "bioicons",
+  "kidney 2"
+ ],
+ "r-kidney-2": [
+  "bioicons",
+  "kidney 2"
+ ],
+ "r-kidney-cross-section": [
+  "bioicons",
+  "kidney 2"
+ ],
+ "r-laminar-flow-hood": [
+  "bioicons",
+  "cleanbench"
+ ],
+ "r-langerhans-cell": [
+  "bioicons",
+  "langerhans cell"
+ ],
+ "r-larynx": [
+  "bioicons",
+  "larynx"
+ ],
+ "r-light-microscope": [
+  "bioicons",
+  "microscope"
+ ],
+ "r-liquid-nitrogen": [
+  "bioicons",
+  "dewar big"
+ ],
+ "r-liver": [
+  "bioicons",
+  "liver"
+ ],
+ "r-liver-2": [
+  "bioicons",
+  "liver"
+ ],
+ "r-lung-single": [
+  "bioicons",
+  "lung"
+ ],
+ "r-lungs": [
+  "bioicons",
+  "lung"
+ ],
+ "r-lungs-2": [
+  "bioicons",
+  "lung"
+ ],
+ "r-lungs-with-trachea": [
+  "reactome",
+  "Lungs and Trachea"
+ ],
+ "r-lymph-node-histology": [
+  "reactome",
+  "Lymph node"
+ ],
+ "r-lymph-node-section": [
+  "reactome",
+  "Lymph node"
+ ],
+ "r-lymphatic-system": [
+  "bioicons",
+  "lymphatic system"
+ ],
+ "r-m1-macrophage-2": [
+  "reactome",
+  "M1 Macrophage"
+ ],
+ "r-m2-macrophage-2": [
+  "reactome",
+  "M2 Macrophage"
+ ],
+ "r-macrophage-2": [
+  "bioicons",
+  "macrophage"
+ ],
+ "r-magnetic-stirrer-2": [
+  "bioicons",
+  "magnet stirringplate"
+ ],
+ "r-mass-spectrometer-2": [
+  "bioicons",
+  "mass spectrometer MS"
+ ],
+ "r-mast-cell-2": [
+  "bioicons",
+  "mast cell 1"
+ ],
+ "r-media-bottle-with-filter-cap": [
+  "bioicons",
+  "bottle"
+ ],
+ "r-megakaryocyte": [
+  "bioicons",
+  "megakaryocyte"
+ ],
+ "r-meiosis-i": [
+  "bioicons",
+  "meiosis"
+ ],
+ "r-melanocyte": [
+  "bioicons",
+  "melanocyte"
+ ],
+ "r-metaphase": [
+  "reactome",
+  "Mitotic Metaphase"
+ ],
+ "r-microcentrifuge-tube-1-5-ml": [
+  "bioicons",
+  "1 5 TUBE"
+ ],
+ "r-microcentrifuge-tube-1-5-ml-closed": [
+  "bioicons",
+  "microtube closed"
+ ],
+ "r-micropipette": [
+  "bioicons",
+  "micropipette"
+ ],
+ "r-microtubule": [
+  "bioicons",
+  "cell microtubule"
+ ],
+ "r-mini-centrifuge": [
+  "bioicons",
+  "Low speed centrifuge"
+ ],
+ "r-mitochondrion-2": [
+  "bioicons",
+  "mitochondrium 6"
+ ],
+ "r-mortar-and-pestle": [
+  "bioicons",
+  "mortar"
+ ],
+ "r-myofibril": [
+  "bioicons",
+  "muscle myofibril"
+ ],
+ "r-myosin-ii": [
+  "reactome",
+  "Non-Muscle Myosin II"
+ ],
+ "r-nail": [
+  "bioicons",
+  "nail"
+ ],
+ "r-nasal-cavity": [
+  "bioicons",
+  "nasal cavity"
+ ],
+ "r-nephron": [
+  "bioicons",
+  "nephron 2d"
+ ],
+ "r-neuron": [
+  "bioicons",
+  "neuron"
+ ],
+ "r-neutrophil-2": [
+  "bioicons",
+  "neutrophil"
+ ],
+ "r-nk-cell-2": [
+  "bioicons",
+  "nk cell"
+ ],
+ "r-nmr-spectrometer": [
+  "bioicons",
+  "nmr spectrometer"
+ ],
+ "r-nuclear-pore-complex": [
+  "reactome",
+  "Nuclear pore complex"
+ ],
+ "r-nuclear-pore-top-view": [
+  "reactome",
+  "Nuclear pore complex"
+ ],
+ "r-oocyte": [
+  "reactome",
+  "Fertilized oocyte"
+ ],
+ "r-orbital-shaker": [
+  "bioicons",
+  "shaker"
+ ],
+ "r-pancreas": [
+  "bioicons",
+  "pancreas"
+ ],
+ "r-pasteur-pipette-glass": [
+  "bioicons",
+  "pipette glass"
+ ],
+ "r-pcr-schematic": [
+  "bioicons",
+  "thermalcycler pcr 2"
+ ],
+ "r-petri-dish-with-colonies": [
+  "bioicons",
+  "Bacteria colonies"
+ ],
+ "r-ph-meter-2": [
+  "bioicons",
+  "ph meter"
+ ],
+ "r-pipette-controller": [
+  "bioicons",
+  "pipette pistol"
+ ],
+ "r-podocyte": [
+  "reactome",
+  "Podocyte"
+ ],
+ "r-probe-sonicator": [
+  "bioicons",
+  "sonicator"
+ ],
+ "r-prometaphase": [
+  "reactome",
+  "Mitotic Prometaphase"
+ ],
+ "r-prophase": [
+  "reactome",
+  "Mitotic Prophase"
+ ],
+ "r-pulmonary-circulation": [
+  "bioicons",
+  "pulmonary circulation"
+ ],
+ "r-qpcr-machine-2": [
+  "bioicons",
+  "qpcr machine"
+ ],
+ "r-quartz-cuvette": [
+  "bioicons",
+  "cuvette"
+ ],
+ "r-reagent-bottle": [
+  "bioicons",
+  "Reagent bottle"
+ ],
+ "r-reagent-reservoir": [
+  "bioicons",
+  "pipette box"
+ ],
+ "r-rectum": [
+  "bioicons",
+  "rectum"
+ ],
+ "r-reproductive-system-female": [
+  "reactome",
+  "Female reproductive system"
+ ],
+ "r-reproductive-system-male": [
+  "reactome",
+  "Female reproductive system"
+ ],
+ "r-reticulocyte": [
+  "bioicons",
+  "reticulocyte"
+ ],
+ "r-rough-endoplasmic-reticulum": [
+  "bioicons",
+  "Endoplasmic Reticulum"
+ ],
+ "r-round-cell": [
+  "bioicons",
+  "vacuole round"
+ ],
+ "r-sanger-sequencer": [
+  "bioicons",
+  "DNA sequencer"
+ ],
+ "r-scanning-electron-microscope": [
+  "bioicons",
+  "scanning electron microscope sem"
+ ],
+ "r-scientist": [
+  "bioicons",
+  "Scientist female"
+ ],
+ "r-separatory-funnel": [
+  "bioicons",
+  "separating funnel"
+ ],
+ "r-skin-cross-section": [
+  "bioicons",
+  "skin normal"
+ ],
+ "r-skin-cross-section-2": [
+  "bioicons",
+  "skin normal"
+ ],
+ "r-small-intestine": [
+  "bioicons",
+  "small intestine 2"
+ ],
+ "r-smooth-endoplasmic-reticulum": [
+  "bioicons",
+  "Endoplasmic Reticulum"
+ ],
+ "r-smooth-muscle-cell": [
+  "reactome",
+  "Smooth muscle cell"
+ ],
+ "r-smooth-muscle-tissue": [
+  "reactome",
+  "Smooth muscle cell"
+ ],
+ "r-spatula": [
+  "bioicons",
+  "spatula side"
+ ],
+ "r-spectrophotometer": [
+  "bioicons",
+  "spectrophotometer"
+ ],
+ "r-sperm-cell": [
+  "reactome",
+  "Sperm cell"
+ ],
+ "r-spleen-organ": [
+  "bioicons",
+  "spleen 1"
+ ],
+ "r-stomach": [
+  "bioicons",
+  "stomach"
+ ],
+ "r-stomach-2": [
+  "bioicons",
+  "stomach"
+ ],
+ "r-stomach-cross-section": [
+  "bioicons",
+  "stomach"
+ ],
+ "r-sweat-gland": [
+  "reactome",
+  "Sweat gland"
+ ],
+ "r-syringe-2": [
+  "bioicons",
+  "syringe"
+ ],
+ "r-t75-cell-culture-flask": [
+  "bioicons",
+  "T75 flask"
+ ],
+ "r-teeth": [
+  "bioicons",
+  "teeth child"
+ ],
+ "r-test-tube-with-stopper": [
+  "bioicons",
+  "testtube glass"
+ ],
+ "r-thermocycler": [
+  "bioicons",
+  "thermalcycler pcr"
+ ],
+ "r-thymus-adult": [
+  "reactome",
+  "Thymus gland"
+ ],
+ "r-tongue": [
+  "bioicons",
+  "tongue"
+ ],
+ "r-trachea": [
+  "reactome",
+  "Trachea"
+ ],
+ "r-transfer-pipette-plastic": [
+  "bioicons",
+  "pipette plastic"
+ ],
+ "r-transmission-electron-microscope": [
+  "bioicons",
+  "transmission electron microscope tem"
+ ],
+ "r-ultra-low-freezer-80-c": [
+  "bioicons",
+  "freezer"
+ ],
+ "r-vascular-smooth-muscle-cell": [
+  "reactome",
+  "Smooth muscle cell"
+ ],
+ "r-vein": [
+  "bioicons",
+  "vein 3"
+ ],
+ "r-volumetric-flask": [
+  "bioicons",
+  "flask empty"
+ ],
+ "r-vortex-mixer-2": [
+  "bioicons",
+  "vortex mixer"
+ ],
+ "r-water-bath-2": [
+  "bioicons",
+  "water bath"
+ ],
+ "r-zebrafish": [
+  "bioicons",
+  "zebrafish simplified"
+ ],
+ "r-zygote": [
+  "bioicons",
+  "zygote"
+ ]
+}

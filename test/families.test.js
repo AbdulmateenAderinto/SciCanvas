@@ -5,6 +5,8 @@ const A = require('./load-app');
 
 const fam = A.ICONS.filter((i) => i.subject && i.family);
 const subjects = fam.filter((i) => i.subject === i.id);
+// Code-drawn entries; subjects shown with library artwork (familyart.js) are checked in organs.test.js.
+const drawn = fam.filter((i) => !i.libraryArt);
 
 test('batch 1 adds distinct subjects with variants behind them', () => {
   assert.ok(subjects.length >= 200, `${subjects.length} subjects`);
@@ -16,7 +18,7 @@ test('batch 1 adds distinct subjects with variants behind them', () => {
 });
 
 test('family icons follow the house style', () => {
-  for (const ic of fam) {
+  for (const ic of drawn) {
     const svg = ic.draw(ic.color);
     assert.doesNotMatch(svg, /NaN|undefined|Infinity/, ic.name);
     assert.match(svg, /data-part="/, `${ic.name} has named parts`);
@@ -30,7 +32,7 @@ test('family icons follow the house style', () => {
 
 test('outlines are a shade of their own fill, not a heavy dark line', () => {
   const lum = (h) => { const [r, g, b] = A.Color.hexToRgb(h); return 0.299 * r + 0.587 * g + 0.114 * b; };
-  for (const ic of subjects.filter((i) => !i.reference)) for (const [, fl, st] of ic.draw(ic.color).matchAll(/fill="(#[0-9a-f]{6})" stroke="(#[0-9a-f]{6})"/gi))
+  for (const ic of subjects.filter((i) => !i.reference && !i.libraryArt)) for (const [, fl, st] of ic.draw(ic.color).matchAll(/fill="(#[0-9a-f]{6})" stroke="(#[0-9a-f]{6})"/gi))
     assert.ok(lum(fl) - lum(st) < 110, `${ic.name}: ${fl} vs ${st}`);
 });
 
@@ -42,7 +44,7 @@ test('recolouring a generated cell recolours its nucleus too', () => {
 });
 
 test('reference-style cells recolour the cytoplasm and keep the nucleus colour', () => {
-  const ic = A.ICONS.find((i) => i.name === 'Naive B cell' && i.family);
+  const ic = A.ICONS.find((i) => i.reference && i.family && !i.libraryArt);
   const a = ic.draw('#b0d4f1'), b = ic.draw('#a9d6b0');
   assert.notEqual(a, b);
   const nuc = (s) => s.split('data-part="nucleus"')[1].split('</g>')[0];
