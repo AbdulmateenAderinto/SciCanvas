@@ -250,7 +250,17 @@
     if (!to || to.toLowerCase() === from.toLowerCase()) return svg;
     const h0 = mainHue(svg); if (h0 == null) return svg;
     const [ht, st] = hsl(to), [hf, sf] = hsl(from), dh = ht - hf, ds = sf > 0.05 ? st / sf : 1;
-    return svg.replace(/#[0-9a-fA-F]{6}\b/g, (h) => { const [hh, s1, l] = hsl(h); if (s1 < 0.12 || hueGap(hh, h0) > 40) return h; return hex((hh + dh + 360) % 360, Math.min(1, s1 * ds), l); });
+    const kept = []; // nucleus and chromatin keep their own colours, like the generated cells
+    svg = svg.replace(/<g data-part="[^"]*(nucle|chromatin)[^"]*"/g, (m) => m + ' data-keep="1"');
+    let out = '', i = 0;
+    for (;;) {
+      const st = svg.indexOf('data-keep="1"', i); if (st < 0) { out += svg.slice(i); break; }
+      const gs = svg.lastIndexOf('<g', st); let j = st, depth = 1;
+      while (depth) { const o = svg.indexOf('<g', j), c = svg.indexOf('</g>', j); if (c < 0) { j = svg.length; break; } if (o >= 0 && o < c) { depth++; j = o + 2; } else { depth--; j = c + 4; } }
+      out += svg.slice(i, gs) + `@@KEEP${kept.length}@@`; kept.push(svg.slice(gs, j).split(' data-keep="1"').join('')); i = j;
+    }
+    svg = out;
+    return svg.replace(/#[0-9a-fA-F]{6}\b/g, (h) => { const [hh, s1, l] = hsl(h); if (s1 < 0.12 || hueGap(hh, h0) > 40) return h; return hex((hh + dh + 360) % 360, Math.min(1, s1 * ds), l); }).replace(/@@KEEP(\d+)@@/g, (m, k) => kept[+k]);
   }
   const NO_RECOLOUR = /mouse|tube|centrifuge|arabidopsis|heart/i; // natural or product colours: one version only
   function applyRefs(refs) {

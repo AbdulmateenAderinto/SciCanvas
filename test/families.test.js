@@ -34,11 +34,19 @@ test('outlines are a shade of their own fill, not a heavy dark line', () => {
     assert.ok(lum(fl) - lum(st) < 110, `${ic.name}: ${fl} vs ${st}`);
 });
 
-test('recolouring a cell recolours its nucleus too', () => {
-  const ic = A.ICONS.find((i) => i.name === 'Naive B cell');
+test('recolouring a generated cell recolours its nucleus too', () => {
+  const ic = A.ICONS.find((i) => i.name === 'Classical monocyte' && i.family);
   const a = ic.draw('#b0d4f1'), b = ic.draw('#a9d6b0');
   const nuc = (s) => (s.split('data-part="nucleus"')[1].split('</g>')[0].match(/fill="#[0-9a-f]{6}"/gi) || []).join();
   assert.notEqual(nuc(a), nuc(b));
+});
+
+test('reference-style cells recolour the cytoplasm and keep the nucleus colour', () => {
+  const ic = A.ICONS.find((i) => i.name === 'Naive B cell' && i.family);
+  const a = ic.draw('#b0d4f1'), b = ic.draw('#a9d6b0');
+  assert.notEqual(a, b);
+  const nuc = (s) => s.split('data-part="nucleus"')[1].split('</g>')[0];
+  assert.equal(nuc(a), nuc(b));
 });
 
 test('search shows one tile per subject; variants stay findable', () => {
