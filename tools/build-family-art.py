@@ -11,7 +11,7 @@ Each drawing is cleaned exactly as tools/build-organ-art.py cleans organ art (no
 or external images; class styles inlined; ids made unique per drawing). Geometry is copied, not redrawn.
 
 Usage: python3 tools/build-family-art.py <path to unpacked iconpacks folder>
-Map entries: "subject id": ["bioicons" | "reactome", "name in that pack's pack.json"]
+Map entries: "subject id" (or the id of any other icon to swap): ["bioicons" | "reactome", "name in that pack's pack.json"]
 """
 import importlib.util
 import json

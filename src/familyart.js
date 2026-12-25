@@ -1,4 +1,4 @@
-// Library artwork for Catalogue subjects (v2.2). The Catalogue (families*.js) is drawn in code, which suits schematic
+// Library artwork for Catalogue subjects and a few other realistic icons (v2.2). The Catalogue (families*.js) is drawn in code, which suits schematic
 // subjects (DNA, plasmids, membranes, pathways) but cannot reach the realism of professional illustration for real
 // objects. For the subjects listed in tools/family-art-map.json (instruments, glassware, plates, cells, organelles,
 // organs, animals), the default icon style shows openly licensed artwork from familyart-data.js instead: Servier
@@ -18,6 +18,8 @@
   }
   const bySubject = new Map();
   for (const ic of ICONS) if (ic.family && ic.subject && ART[ic.subject]) (bySubject.get(ic.subject) || bySubject.set(ic.subject, []).get(ic.subject)).push(ic);
+  // A key that names an icon outside the Catalogue (e.g. the Soft and Refined mice) swaps that icon alone.
+  for (const key of Object.keys(ART)) if (!bySubject.has(key) && typeof ICON_MAP !== 'undefined' && ICON_MAP[key]) bySubject.set(key, [ICON_MAP[key]]);
   for (const [key, list] of bySubject) {
     const a = ART[key], def = a.colour.toLowerCase();
     for (const ic of list) {

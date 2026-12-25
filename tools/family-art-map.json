@@ -1,4 +1,8 @@
 {
+ "mouse": [
+  "bioicons",
+  "mouse gray"
+ ],
  "r-12-well-culture-plate": [
   "bioicons",
   "12 well plate"
@@ -62,6 +66,14 @@
  "r-autoclave": [
   "bioicons",
   "autoclave"
+ ],
+ "r-bacterial-cell-cutaway": [
+  "bioicons",
+  "bacterium interior"
+ ],
+ "r-bacteriophage-2": [
+  "bioicons",
+  "phage 2"
  ],
  "r-basophil-2": [
   "reactome",
@@ -231,6 +243,10 @@
   "reactome",
   "Enterocyte"
  ],
+ "r-enveloped-virus-with-spikes": [
+  "bioicons",
+  "herpes simplex virus"
+ ],
  "r-eosinophil-2": [
   "bioicons",
   "eosinophil"
@@ -371,6 +387,10 @@
   "bioicons",
   "langerhans islet pancreas"
  ],
+ "r-iv-drip-bag": [
+  "bioicons",
+  "infusion bag blue"
+ ],
  "r-keratin-filament": [
   "reactome",
   "Keratin filament"
@@ -390,6 +410,18 @@
  "r-kidney-cross-section": [
   "bioicons",
   "kidney 2"
+ ],
+ "r-lab-mouse-black": [
+  "bioicons",
+  "mouse darkgray"
+ ],
+ "r-lab-mouse-side": [
+  "bioicons",
+  "mouse gray"
+ ],
+ "r-laboratory-mouse": [
+  "bioicons",
+  "mouse gray"
  ],
  "r-laminar-flow-hood": [
   "bioicons",
@@ -519,6 +551,10 @@
   "bioicons",
   "mortar"
  ],
+ "r-mouse-walking": [
+  "bioicons",
+  "mouse thin"
+ ],
  "r-myofibril": [
   "bioicons",
   "muscle myofibril"
@@ -591,6 +627,10 @@
   "bioicons",
   "ph meter"
  ],
+ "r-pill-capsule": [
+  "bioicons",
+  "drug capsule 1"
+ ],
  "r-pipette-controller": [
   "bioicons",
   "pipette pistol"
@@ -622,6 +662,10 @@
  "r-quartz-cuvette": [
   "bioicons",
   "cuvette"
+ ],
+ "r-rat-side": [
+  "bioicons",
+  "rat white"
  ],
  "r-reagent-bottle": [
   "bioicons",
@@ -798,5 +842,21 @@
  "r-zygote": [
   "bioicons",
   "zygote"
+ ],
+ "s-lab-mouse-soft": [
+  "bioicons",
+  "mouse gray"
+ ],
+ "s-mouse-c57bl-6-black-realistic": [
+  "bioicons",
+  "mouse darkgray"
+ ],
+ "s-mouse-soft": [
+  "bioicons",
+  "mouse gray"
+ ],
+ "s-rat": [
+  "bioicons",
+  "rat adult"
  ]
 }
