@@ -63,5 +63,6 @@ test('search shows one tile per subject; variants stay findable', () => {
 
 test('the Catalogue chip lists one tile per subject', () => {
   const chip = A.searchIcons('', { cat: 'Catalogue', limit: 99999 });
-  assert.equal(chip.total, subjects.length);
+  // Code-drawn real objects without library art are held back from the chip (familyart.js).
+  assert.equal(chip.total, subjects.filter((i) => !i.heldBack).length);
 });

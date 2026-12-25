@@ -41,4 +41,10 @@
       };
     }
   }
+
+  // The house style (2026-12-25) keeps code drawing for schematic subjects only. Code-drawn family icons of real
+  // objects, organisms and anatomy that have no library art yet are held back: they stay usable and searchable,
+  // but leave the Catalogue chip and rank below library drawings.
+  const REAL = new Set(['Lab equipment', 'Lab consumables', 'Anatomy & organs', 'Model organisms', 'Plants & ecology', 'Microbes & viruses', 'Clinical', 'People & places'].map((a) => `Catalogue · ${a}`));
+  for (const ic of ICONS) if (ic.family && !ic.libraryArt && REAL.has(ic.cat)) ic.heldBack = true;
 })();
