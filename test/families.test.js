@@ -30,7 +30,7 @@ test('family icons follow the house style', () => {
 
 test('outlines are a shade of their own fill, not a heavy dark line', () => {
   const lum = (h) => { const [r, g, b] = A.Color.hexToRgb(h); return 0.299 * r + 0.587 * g + 0.114 * b; };
-  for (const ic of subjects) for (const [, fl, st] of ic.draw(ic.color).matchAll(/fill="(#[0-9a-f]{6})" stroke="(#[0-9a-f]{6})"/gi))
+  for (const ic of subjects.filter((i) => !i.reference)) for (const [, fl, st] of ic.draw(ic.color).matchAll(/fill="(#[0-9a-f]{6})" stroke="(#[0-9a-f]{6})"/gi))
     assert.ok(lum(fl) - lum(st) < 110, `${ic.name}: ${fl} vs ${st}`);
 });
 

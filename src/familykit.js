@@ -232,5 +232,40 @@
     cross: (x, y, c = '#6f7880') => circ(x, y, 6.5, c, { w: 0.8 }) + stroke(`M${x - 2.8} ${y - 2.8} l5.6 5.6 M${x + 2.8} ${y - 2.8} l-5.6 5.6`, '#fff', 1.6),
   };
 
-  globalThis.FamilyKit = { STYLE, finish, nucColour, simpleY, subject, recolours, subjects, cell, nucleus, surface, antibody, domain, hiBody, badge, L, D };
+  // ---------- Reference drawings (the chosen house style) ----------
+  // applyRefs({ name: svgBody }) swaps a subject's drawing (and its variants') for a hand-tuned 120×120 reference.
+  // Recolouring rotates every colour whose hue sits near the drawing's main hue, keeping its lightness and saturation.
+  const hsl = (h) => { const [r, g, b] = Color.hexToRgb(h).map((v) => v / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, d = mx - mn;
+    if (!d) return [0, 0, l]; const s1 = d / (1 - Math.abs(2 * l - 1)); let hh = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return [(hh * 60 + 360) % 360, s1, l]; };
+  const hex = (h, s1, l) => { const c1 = (1 - Math.abs(2 * l - 1)) * s1, x = c1 * (1 - Math.abs(((h / 60) % 2) - 1)), m = l - c1 / 2;
+    const [r, g, b] = h < 60 ? [c1, x, 0] : h < 120 ? [x, c1, 0] : h < 180 ? [0, c1, x] : h < 240 ? [0, x, c1] : h < 300 ? [x, 0, c1] : [c1, 0, x];
+    return '#' + [r, g, b].map((v) => Math.round((v + m) * 255).toString(16).padStart(2, '0')).join(''); };
+  const hueGap = (a, b) => Math.abs(((a - b + 540) % 360) - 180);
+  function mainHue(svg) {
+    const bins = new Map();
+    for (const [, h] of svg.matchAll(/fill="(#[0-9a-fA-F]{6})"/g)) { const [hh, s1] = hsl(h); if (s1 < 0.15) continue; const k = Math.round(hh / 20); bins.set(k, (bins.get(k) || 0) + 1); }
+    let best = null, n = 0; for (const [k, v] of bins) if (v > n) { best = k; n = v; } return best == null ? null : best * 20;
+  }
+  function recolourRef(svg, from, to) {
+    if (!to || to.toLowerCase() === from.toLowerCase()) return svg;
+    const h0 = mainHue(svg); if (h0 == null) return svg;
+    const [ht, st] = hsl(to), [hf, sf] = hsl(from), dh = ht - hf, ds = sf > 0.05 ? st / sf : 1;
+    return svg.replace(/#[0-9a-fA-F]{6}\b/g, (h) => { const [hh, s1, l] = hsl(h); if (s1 < 0.12 || hueGap(hh, h0) > 40) return h; return hex((hh + dh + 360) % 360, Math.min(1, s1 * ds), l); });
+  }
+  const NO_RECOLOUR = /mouse|tube|centrifuge|arabidopsis|heart/i; // natural or product colours: one version only
+  function applyRefs(refs) {
+    for (const [name, body] of Object.entries(refs)) {
+      const base = ICONS.find((i) => i.family && i.name === name && i.subject === i.id); if (!base) continue;
+      if (NO_RECOLOUR.test(name)) { // drop that subject's colour variants
+        for (let k = ICONS.length - 1; k >= 0; k--) { const ic = ICONS[k]; if (ic.subject === base.id && ic !== base) { ICONS.splice(k, 1); delete ICON_MAP[ic.id]; } }
+        subjects.set(base.id, [base.id]);
+      }
+      for (const ic of ICONS.filter((i) => i.subject === base.id)) {
+        const col = ic.color; ic.vb = [120, 120]; ic.reference = 'astra';
+        ic.draw = (c) => recolourRef(body, base.color, ic === base ? (c || col) : (c && c !== col ? c : col));
+      }
+    }
+  }
+
+  globalThis.FamilyKit = { applyRefs, recolourRef, STYLE, finish, nucColour, simpleY, subject, recolours, subjects, cell, nucleus, surface, antibody, domain, hiBody, badge, L, D };
 })();
