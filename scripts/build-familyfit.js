@@ -1,3 +1,4 @@
+/* global document */
 // Measures every generated Catalogue icon in Chromium and writes src/familyfit.js: a per-subject transform that frames
 // the painted area at about 104 of a 120 box (Astra 6.3's framing rule). Run after adding or changing family icons:
 //   node scripts/build-familyfit.js
