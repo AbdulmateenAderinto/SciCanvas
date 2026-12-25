@@ -277,5 +277,16 @@
     }
   }
 
-  globalThis.FamilyKit = { applyRefs, recolourRef, STYLE, finish, nucColour, simpleY, subject, recolours, subjects, cell, nucleus, surface, antibody, domain, hiBody, badge, L, D };
+  // applyFit({ name: [k, dx, dy] }): frame a generated subject (and its variants) in a 120 box (scripts/build-familyfit.js).
+  function applyFit(fit) {
+    for (const [name, [k, dx, dy]] of Object.entries(fit)) {
+      const base = ICONS.find((i) => i.family && i.name === name && i.subject === i.id && !i.reference); if (!base) continue;
+      for (const ic of ICONS.filter((i) => i.subject === base.id)) {
+        const draw = ic.rawDraw || ic.draw; ic.rawDraw = draw; ic.vb = [120, 120]; ic.framed = true;
+        ic.draw = (c) => `<g transform="translate(${dx} ${dy}) scale(${k})">${draw(c)}</g>`;
+      }
+    }
+  }
+
+  globalThis.FamilyKit = { applyFit, applyRefs, recolourRef, STYLE, finish, nucColour, simpleY, subject, recolours, subjects, cell, nucleus, surface, antibody, domain, hiBody, badge, L, D };
 })();
