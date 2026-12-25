@@ -11,3 +11,4 @@ dist/
 # Icon libraries exported from your own subscriptions (e.g. BioRender) stay on your own computer
 BioRender library*/
 *biorender*/
+__pycache__/
